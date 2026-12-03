@@ -16,8 +16,8 @@ last_modified_at: 2026-11-20T15:43:31+00:00
         <li class="fig"><b>12</b><span>CVEs assigned</span></li>
         <li class="fig"><b>29</b><span>Advisories published</span></li>
         <li class="fig"><b>19</b><span>Projects credited</span></li>
-        <li class="fig"><b>167</b><span>Reports filed</span></li>
-        <li class="fig"><b>59</b><span>Projects audited</span></li>
+        <li class="fig"><b>250</b><span>Reports filed</span></li>
+        <li class="fig"><b>80</b><span>Projects audited</span></li>
       </ul>
 
 <!-- COUNTERS:END -->
@@ -56,7 +56,7 @@ last_modified_at: 2026-11-20T15:43:31+00:00
 <!-- ADVISORIES:START -->
 
       <div class="cards">
-        <a class="card" data-sev="critical" href="/advisories/cve-2026-130169/"><div class="card-top"><span class="card-score">10.0</span><span class="card-sev">Critical</span></div><div class="card-proj">autogpt-platform-beta</div><p class="card-hook"></p><div class="card-foot"><span class="card-cls">Authentication bypass</span><span class="card-cwe">CWE-287</span><span class="k-cve">CVE</span></div></a>
+        <a class="card" data-sev="critical" href="/advisories/ghsa-24q6-6h89-f9p7/"><div class="card-top"><span class="card-score">10.0</span><span class="card-sev">Critical</span></div><div class="card-proj">autogpt-platform-beta</div><p class="card-hook"></p><div class="card-foot"><span class="card-cls">Authentication bypass</span><span class="card-cwe">CWE-287</span><span class="k-cve">CVE</span></div></a>
         <a class="card" data-sev="critical" href="/advisories/ghsa-42mf-vpmr-gw5r/"><div class="card-top"><span class="card-score">9.9</span><span class="card-sev">Critical</span></div><div class="card-proj">ag2</div><p class="card-hook">Command Filter Bypass in LocalShellEnvironment via shell=True Allows Arbitrary OS Command Execution</p><div class="card-foot"><span class="card-cls">Command injection</span><span class="card-cwe">CWE-78</span><span class="k-ghsa">GHSA</span></div></a>
         <a class="card" data-sev="high" href="/advisories/ghsa-jmr9-98g4-2phv/"><div class="card-top"><span class="card-score">8.7</span><span class="card-sev">High</span></div><div class="card-proj">github.com/portainer/portainer</div><p class="card-hook">Non-admin bind-mount restriction bypass via Docker local-driver volumes and automatic Git redeploy (incomplete fix of CVE-2026-44849 and CVE-2026-44850)</p><div class="card-foot"><span class="card-cls">Access control</span><span class="card-cwe">CWE-284</span><span class="k-ghsa">GHSA</span></div></a>
         <a class="card" data-sev="critical" href="/advisories/cve-2026-49950/"><div class="card-top"><span class="card-score">9.3</span><span class="card-sev">Critical</span></div><div class="card-proj">xinference</div><p class="card-hook">Unauthenticated remote code execution through the Xinference actor transport</p><div class="card-foot"><span class="card-cls">Missing authentication</span><span class="card-cwe">CWE-306</span><span class="k-cve">CVE</span></div></a>
@@ -221,12 +221,12 @@ last_modified_at: 2026-11-20T15:43:31+00:00
       <ol class="coverage">
         <li>
           <span class="src"><b>Cyber Florida</b><time datetime="2026-06-02">2 Jun 2026</time></span>
-          <span class="ttl"><a href="https://cyberflorida.org/career-launch-series-from-socap-to-security-engineering/">Career Launch Series: From SOCAP to Security Engineering</a></span>
+          <span class="ttl"><a href="https://web.archive.org/web/20261013234142/https://cyberflorida.org/career-launch-series-from-socap-to-security-engineering/">Career Launch Series: From SOCAP to Security Engineering</a></span>
           <span class="nt">Work shout out</span>
         </li>
         <li>
           <span class="src"><b>Cyber Florida</b><time datetime="2026-05-20">20 May 2026</time></span>
-          <span class="ttl"><a href="https://cyberflorida.org/technical-threat-advisory-cve-2026-45675/">Technical Threat Advisory: CVE-2026-45675</a></span>
+          <span class="ttl">Technical Threat Advisory: CVE-2026-45675</span>
           <span class="nt">Credits the CVE discovery</span>
         </li>
         <li>
