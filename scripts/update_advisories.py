@@ -25,8 +25,8 @@ UA = "sfwani-profile-updater"
 
 # These two come from private research notes rather than the API, so they are
 # maintained by hand. Everything else on the page is derived from public data.
-REPORTS_FILED = 167
-PROJECTS_AUDITED = 59
+REPORTS_FILED = 250
+PROJECTS_AUDITED = 80
 
 SEVERITY_RANK = {"critical": 0, "high": 1, "medium": 2, "low": 3}
 SEVERITY_COLOR = {"critical": "8b1a1a", "high": "cf222e", "medium": "d4a72c", "low": "2da44e"}
@@ -131,6 +131,17 @@ def row_facts(s, a, repo):
     return {"vulns": F.vulns_of(a), "disc": disc}
 
 
+def page_url(a):
+    """Link to the writeup page that exists. A CVE is often assigned after the page
+    was written under its GHSA ID; linking by CVE then pointed at a page that was
+    never built (404). Prefer whichever ID already has a page on disk."""
+    base = os.path.join(os.path.dirname(README) or ".", "advisories")
+    for ident in (a.get("cve_id"), a.get("ghsa_id")):
+        if ident and os.path.exists(os.path.join(base, ident.lower() + ".md")):
+            return f"/advisories/{ident.lower()}/"
+    return f"/advisories/{(a.get('cve_id') or a['ghsa_id']).lower()}/"
+
+
 def resolve_repo_level(s, repo, ghsa_id):
     """Only returns an advisory that is published and where USER credit is accepted."""
     r = s.get(f"{API}/repos/{repo}/security-advisories/{ghsa_id}", timeout=30)
@@ -161,7 +172,7 @@ def resolve_repo_level(s, repo, ghsa_id):
         "severity": (a.get("severity") or "").capitalize(),
         "package": packages[0] if packages else repo.split("/")[-1],
         "cwe": cwes[0] if cwes else None,
-        "url": f"/advisories/{(a.get('cve_id') or a['ghsa_id']).lower()}/",
+        "url": page_url(a),
         "published": (a.get("published_at") or "")[:10],
         "summary": (a.get("summary") or "").strip(),
         **row_facts(s, a, repo),
@@ -189,7 +200,7 @@ def resolve(s, ghsa_id):
         "severity": (a.get("severity") or "").capitalize(),
         "package": packages[0] if packages else "n/a",
         "cwe": cwes[0] if cwes else None,
-        "url": f"/advisories/{(a.get('cve_id') or a['ghsa_id']).lower()}/",
+        "url": page_url(a),
         "published": (maintainer_published(s, a) or "")[:10],
         "summary": (a.get("summary") or "").strip(),
         **row_facts(s, a, None),
