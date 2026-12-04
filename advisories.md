@@ -6,7 +6,7 @@ seo_title: "Published security advisories credited to Sanaan Fayaz Wani"
 role: "Every advisory below is published and credited. Reports still in coordinated disclosure are not listed, named or hinted at until the maintainer publishes them."
 description: Published security advisories credited to Sanaan Fayaz Wani, with CVSS base vectors, weakness classes and full writeups.
 permalink: /advisories/
-last_modified_at: 2026-11-26T17:16:21+00:00
+last_modified_at: 2026-12-04T15:17:49+00:00
 ---
 
 <section class="sec g" id="advisories" aria-labelledby="h-adv">
@@ -183,7 +183,7 @@ last_modified_at: 2026-11-26T17:16:21+00:00
             <tr role="row" data-sev="high">
               <th role="rowheader" scope="row" class="c-nr">13</th>
               <td role="cell" class="c-id"><a href="/advisories/ghsa-jc26-22qp-cgqj/">GHSA-jc26-22qp-cgqj</a></td>
-              <td role="cell" class="c-pkg">trigger.dev</td>
+              <td role="cell" class="c-pkg">Trigger.dev Self-Hosted</td>
               <td role="cell" class="c-sc">7.9</td>
               <td role="cell" class="c-sev sev-high">High</td>
               <td role="cell" class="c-cls">Missing authentication</td>
@@ -191,7 +191,7 @@ last_modified_at: 2026-11-26T17:16:21+00:00
               <td role="cell" class="c-vec"><span class="vm-s">v3.1</span><span class="vm"><i>AV</i><b>A</b></span><span class="vm"><i>AC</i><b>H</b></span><span class="vm"><i>PR</i><b>L</b></span><span class="vm"><i>UI</i><b>N</b></span><span class="vm"><i>S</i><b>C</b></span><span class="vm"><i>C</i><b>H</b></span><span class="vm"><i>I</i><b>H</b></span><span class="vm"><i>A</i><b>L</b></span></td>
               <td role="cell" class="c-pub">2026-09-14</td>
             </tr>
-            <tr role="row" class="peek" id="peek-13" data-sev="high" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone on an adjacent network</em>, with <em>a low-privilege account</em> and no user interaction, given conditions outside the attacker's control, can <em>read and change sensitive data and degrade its availability</em>, and <em>the impact reaches beyond the vulnerable component</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b class="quiet">Fix unclear</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>115 days</b><small>Reported privately 2026-05-22, published 2026-09-14</small></div><a class="pk-a" href="/advisories/ghsa-jc26-22qp-cgqj/">Read the writeup &rarr;</a></div></td></tr>
+            <tr role="row" class="peek" id="peek-13" data-sev="high" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone on an adjacent network</em>, with <em>a low-privilege account</em> and no user interaction, given conditions outside the attacker's control, can <em>read and change sensitive data and degrade its availability</em>, and <em>the impact reaches beyond the vulnerable component</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to 4.9.0</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>115 days</b><small>Reported privately 2026-05-22, published 2026-09-14</small></div><a class="pk-a" href="/advisories/ghsa-jc26-22qp-cgqj/">Read the writeup &rarr;</a></div></td></tr>
             <tr role="row" data-sev="high">
               <th role="rowheader" scope="row" class="c-nr">14</th>
               <td role="cell" class="c-id"><a href="/advisories/ghsa-3c52-v5v2-3r56/">GHSA-3c52-v5v2-3r56</a></td>

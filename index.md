@@ -6,7 +6,7 @@ seo_title: "Sanaan Fayaz Wani - Security Engineer and vulnerability researcher"
 role: "Security Engineer at Amazon, bringing agentic AI into identity and access management. Independent vulnerability research across open source infrastructure."
 description: Vulnerability research on AI agent frameworks and LLM infrastructure. Assigned CVEs and published, credited advisories, each with root cause, reproduction and fix.
 permalink: /
-last_modified_at: 2026-12-03T00:34:06+00:00
+last_modified_at: 2026-12-04T15:17:49+00:00
 ---
 
 <div class="figs-lead g">
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03T00:34:06+00:00
       <ul class="figs">
         <li class="fig"><b>12</b><span>CVEs assigned</span></li>
         <li class="fig"><b>29</b><span>Advisories published</span></li>
-        <li class="fig"><b>19</b><span>Projects credited</span></li>
+        <li class="fig"><b>20</b><span>Projects credited</span></li>
         <li class="fig"><b>250</b><span>Reports filed</span></li>
         <li class="fig"><b>80</b><span>Projects audited</span></li>
       </ul>
