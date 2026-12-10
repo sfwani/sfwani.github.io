@@ -5,8 +5,112 @@
   <link href="https://sfwani.github.io/feed.xml" rel="self"/>
   <link href="https://sfwani.github.io/advisories/"/>
   <id>https://sfwani.github.io/advisories/</id>
-  <updated>2026-11-05T00:00:00Z</updated>
+  <updated>2026-12-07T00:00:00Z</updated>
   <author><name>Sanaan Fayaz Wani</name><uri>https://github.com/sfwani</uri></author>
+  <entry>
+    <title>GHSA-x8j9-8fmf-r3p7: Unbounded response decompression (gzip bomb) in FastGPT&#x27;s shared axios client allows authenticated memory-exhaustion DoS</title>
+    <link href="https://sfwani.github.io/advisories/ghsa-x8j9-8fmf-r3p7/"/>
+    <id>https://sfwani.github.io/advisories/ghsa-x8j9-8fmf-r3p7/</id>
+    <published>2026-12-07T00:00:00Z</published>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>Unbounded response decompression (gzip bomb) in FastGPT&#x27;s shared axios client allows authenticated memory-exhaustion DoS. fastgpt, CVSS 6.5 Medium, CWE-400 Resource exhaustion. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+  </entry>
+  <entry>
+    <title>GHSA-f8ff-j5hq-jqc9: Authenticated remote code execution via CYPHER / NATURAL_LANGUAGE search on the embedded Ladybug graph engine</title>
+    <link href="https://sfwani.github.io/advisories/ghsa-f8ff-j5hq-jqc9/"/>
+    <id>https://sfwani.github.io/advisories/ghsa-f8ff-j5hq-jqc9/</id>
+    <published>2026-12-05T00:00:00Z</published>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Authenticated remote code execution via CYPHER / NATURAL_LANGUAGE search on the embedded Ladybug graph engine. cognee, CVSS 8.8 High, CWE-73 External file path control. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+  </entry>
+  <entry>
+    <title>CVE-2026-126195: Ray Data read_numpy deserialization of untrusted data via hardcoded allow_pickle=True</title>
+    <link href="https://sfwani.github.io/advisories/cve-2026-126195/"/>
+    <id>https://sfwani.github.io/advisories/cve-2026-126195/</id>
+    <published>2026-12-03T00:00:00Z</published>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Ray Data read_numpy deserialization of untrusted data via hardcoded allow_pickle=True. ray, CVSS 8.0 High, CWE-502 Unsafe deserialization. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+  </entry>
+  <entry>
+    <title>GHSA-vx6g-wggx-mwwv: Server-Side Request Forgery (SSRF) Protection Disabled by Default Enables Unauthenticated SSRF via Public Apps</title>
+    <link href="https://sfwani.github.io/advisories/ghsa-vx6g-wggx-mwwv/"/>
+    <id>https://sfwani.github.io/advisories/ghsa-vx6g-wggx-mwwv/</id>
+    <published>2026-12-01T00:00:00Z</published>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>Server-Side Request Forgery (SSRF) Protection Disabled by Default Enables Unauthenticated SSRF via Public Apps. tooljet, CVSS 6.5 Medium, CWE-918 Server side request forgery. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+  </entry>
+  <entry>
+    <title>GHSA-5vw3-3mvq-x566: Locked View Protection Bypass via Bulk View Updates</title>
+    <link href="https://sfwani.github.io/advisories/ghsa-5vw3-3mvq-x566/"/>
+    <id>https://sfwani.github.io/advisories/ghsa-5vw3-3mvq-x566/</id>
+    <published>2026-11-25T00:00:00Z</published>
+    <updated>2026-11-25T00:00:00Z</updated>
+    <summary>Locked View Protection Bypass via Bulk View Updates. nocodb, CVSS 4.3 Medium, CWE-863 Incorrect authorization. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+  </entry>
+  <entry>
+    <title>GHSA-gjf9-3p3r-9h9c: GPUStack model configuration evaluation executes repository Python in the server</title>
+    <link href="https://sfwani.github.io/advisories/ghsa-gjf9-3p3r-9h9c/"/>
+    <id>https://sfwani.github.io/advisories/ghsa-gjf9-3p3r-9h9c/</id>
+    <published>2026-11-11T00:00:00Z</published>
+    <updated>2026-11-11T00:00:00Z</updated>
+    <summary>GPUStack model configuration evaluation executes repository Python in the server. gpustack, CVSS 9.1 Critical, CWE-94 Code injection. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+  </entry>
+  <entry>
+    <title>GHSA-9vwx-hfm8-g59g: Cross-tenant cluster takeover and registration-token theft via SYSTEM-principal write-gate bypass</title>
+    <link href="https://sfwani.github.io/advisories/ghsa-9vwx-hfm8-g59g/"/>
+    <id>https://sfwani.github.io/advisories/ghsa-9vwx-hfm8-g59g/</id>
+    <published>2026-11-11T00:00:00Z</published>
+    <updated>2026-11-11T00:00:00Z</updated>
+    <summary>Cross-tenant cluster takeover and registration-token theft via SYSTEM-principal write-gate bypass. gpustack, CVSS 8.8 High, CWE-284 Access control. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+  </entry>
+  <entry>
+    <title>GHSA-9jmg-hx5p-h592: Cross-tenant model secret disclosure via POST /v2/benchmarks (missing visibility check on model_id)</title>
+    <link href="https://sfwani.github.io/advisories/ghsa-9jmg-hx5p-h592/"/>
+    <id>https://sfwani.github.io/advisories/ghsa-9jmg-hx5p-h592/</id>
+    <published>2026-11-11T00:00:00Z</published>
+    <updated>2026-11-11T00:00:00Z</updated>
+    <summary>Cross-tenant model secret disclosure via POST /v2/benchmarks (missing visibility check on model_id). gpustack, CVSS 7.7 High, CWE-200 Information disclosure. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+  </entry>
+  <entry>
+    <title>GHSA-33f6-vcmh-2xfm: owner_principal_id mass-assignment on update lets a non-admin publish Global or plant rows in other tenants</title>
+    <link href="https://sfwani.github.io/advisories/ghsa-33f6-vcmh-2xfm/"/>
+    <id>https://sfwani.github.io/advisories/ghsa-33f6-vcmh-2xfm/</id>
+    <published>2026-11-11T00:00:00Z</published>
+    <updated>2026-11-11T00:00:00Z</updated>
+    <summary>owner_principal_id mass-assignment on update lets a non-admin publish Global or plant rows in other tenants. gpustack, CVSS 9.0 Critical, CWE-269 Privilege escalation. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+  </entry>
+  <entry>
+    <title>GHSA-7345-vjfr-2hcx: Cluster read endpoint discloses huggingface_token and registry passwords to any authenticated user</title>
+    <link href="https://sfwani.github.io/advisories/ghsa-7345-vjfr-2hcx/"/>
+    <id>https://sfwani.github.io/advisories/ghsa-7345-vjfr-2hcx/</id>
+    <published>2026-11-11T00:00:00Z</published>
+    <updated>2026-11-11T00:00:00Z</updated>
+    <summary>Cluster read endpoint discloses huggingface_token and registry passwords to any authenticated user. gpustack, CVSS 7.7 High, CWE-200 Information disclosure. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+  </entry>
+  <entry>
+    <title>GHSA-mp49-qvg2-jp9f: Missing authorization on POST /v2/model-instances allows cross-tenant model-instance injection</title>
+    <link href="https://sfwani.github.io/advisories/ghsa-mp49-qvg2-jp9f/"/>
+    <id>https://sfwani.github.io/advisories/ghsa-mp49-qvg2-jp9f/</id>
+    <published>2026-11-11T00:00:00Z</published>
+    <updated>2026-11-11T00:00:00Z</updated>
+    <summary>Missing authorization on POST /v2/model-instances allows cross-tenant model-instance injection. gpustack, CVSS 6.4 Medium, CWE-862 Missing authorization. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+  </entry>
+  <entry>
+    <title>GHSA-ff8q-w4m5-4h73: create_cluster binds an arbitrary tenant&#x27;s cloud credential with no ownership check</title>
+    <link href="https://sfwani.github.io/advisories/ghsa-ff8q-w4m5-4h73/"/>
+    <id>https://sfwani.github.io/advisories/ghsa-ff8q-w4m5-4h73/</id>
+    <published>2026-11-11T00:00:00Z</published>
+    <updated>2026-11-11T00:00:00Z</updated>
+    <summary>create_cluster binds an arbitrary tenant&#x27;s cloud credential with no ownership check. gpustack, CVSS 6.4 Medium, CWE-441 Unintended proxy. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+  </entry>
+  <entry>
+    <title>GHSA-9w67-hfxr-j8x9: JWT Token Expiration Ignored Allows Indefinite Session Persistence via Stolen Tokens</title>
+    <link href="https://sfwani.github.io/advisories/ghsa-9w67-hfxr-j8x9/"/>
+    <id>https://sfwani.github.io/advisories/ghsa-9w67-hfxr-j8x9/</id>
+    <published>2026-11-09T00:00:00Z</published>
+    <updated>2026-11-09T00:00:00Z</updated>
+    <summary>JWT Token Expiration Ignored Allows Indefinite Session Persistence via Stolen Tokens. tooljet, CVSS 5.9 Medium, CWE-613 Session expiration. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+  </entry>
   <entry>
     <title>GHSA-5mc6-2qfj-59cg: Opik SDKs render Jinja2/Nunjucks prompt templates without a sandbox, allowing code execution</title>
     <link href="https://sfwani.github.io/advisories/ghsa-5mc6-2qfj-59cg/"/>
@@ -21,7 +125,7 @@
     <id>https://sfwani.github.io/advisories/ghsa-jcc2-3vff-7867/</id>
     <published>2026-11-02T00:00:00Z</published>
     <updated>2026-11-02T00:00:00Z</updated>
-    <summary>Database Credential Exposure via Connection Test Endpoint. nocodb, CVSS 6.5 Medium, CWE-522. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+    <summary>Database Credential Exposure via Connection Test Endpoint. nocodb, CVSS 6.5 Medium, CWE-522 Credential exposure. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
   </entry>
   <entry>
     <title>GHSA-jmgj-cq6g-6hr2: Incorrect Authorization via Base Member Removal</title>
@@ -93,23 +197,23 @@
     <id>https://sfwani.github.io/advisories/ghsa-jmr9-98g4-2phv/</id>
     <published>2026-10-08T00:00:00Z</published>
     <updated>2026-10-08T00:00:00Z</updated>
-    <summary>Non-admin bind-mount restriction bypass via Docker local-driver volumes and automatic Git redeploy (incomplete fix of CVE-2026-44849 and CVE-2026-44850). portainer, CVSS 9.4 Critical, CWE-284 Access control. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+    <summary>Non-admin bind-mount restriction bypass via Docker local-driver volumes and automatic Git redeploy (incomplete fix of CVE-2026-44849 and CVE-2026-44850). portainer, CVSS 8.7 High, CWE-284 Access control. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
   </entry>
   <entry>
-    <title>GHSA-24q6-6h89-f9p7: Hardcoded Default JWT Secret Enables Complete Authentication Bypass</title>
-    <link href="https://sfwani.github.io/advisories/ghsa-24q6-6h89-f9p7/"/>
-    <id>https://sfwani.github.io/advisories/ghsa-24q6-6h89-f9p7/</id>
+    <title>CVE-2026-130169: Hardcoded Default JWT Secret Enables Complete Authentication Bypass</title>
+    <link href="https://sfwani.github.io/advisories/cve-2026-130169/"/>
+    <id>https://sfwani.github.io/advisories/cve-2026-130169/</id>
     <published>2026-10-05T00:00:00Z</published>
     <updated>2026-10-05T00:00:00Z</updated>
-    <summary>Hardcoded Default JWT Secret Enables Complete Authentication Bypass. autogpt-platform-backend, CVSS 10.0 Critical, CWE-287 Authentication bypass. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+    <summary>Hardcoded Default JWT Secret Enables Complete Authentication Bypass. autogpt-platform-beta, CVSS 10.0 Critical, CWE-287 Authentication bypass. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
   </entry>
   <entry>
-    <title>GHSA-57mf-wqwq-6g6x: Hardcoded Default Fernet Encryption Key Exposes All Stored OAuth Credentials</title>
-    <link href="https://sfwani.github.io/advisories/ghsa-57mf-wqwq-6g6x/"/>
-    <id>https://sfwani.github.io/advisories/ghsa-57mf-wqwq-6g6x/</id>
+    <title>CVE-2026-132257: Hardcoded Default Fernet Encryption Key Exposes All Stored OAuth Credentials</title>
+    <link href="https://sfwani.github.io/advisories/cve-2026-132257/"/>
+    <id>https://sfwani.github.io/advisories/cve-2026-132257/</id>
     <published>2026-10-05T00:00:00Z</published>
     <updated>2026-10-05T00:00:00Z</updated>
-    <summary>Hardcoded Default Fernet Encryption Key Exposes All Stored OAuth Credentials. autogpt-platform-backend, CVSS 8.2 High, CWE-321 Hard-coded crypto key. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+    <summary>Hardcoded Default Fernet Encryption Key Exposes All Stored OAuth Credentials. autogpt-platform-beta, CVSS 8.2 High, CWE-321 Hard-coded crypto key. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
   </entry>
   <entry>
     <title>GHSA-42mf-vpmr-gw5r: Command Filter Bypass in LocalShellEnvironment via shell=True Allows Arbitrary OS Command Execution</title>
@@ -144,12 +248,12 @@
     <summary>SSRF in AI Table Generation via uploadUrl: raw fetch without blacklist protection. budibase, CVSS 7.7 High, CWE-918 Server side request forgery. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
   </entry>
   <entry>
-    <title>GHSA-jc26-22qp-cgqj: Supervisor workload API lacks cross-tenant authentication</title>
+    <title>GHSA-jc26-22qp-cgqj: Missing authorization in the workload API allows interference with other deployments&#x27; runs</title>
     <link href="https://sfwani.github.io/advisories/ghsa-jc26-22qp-cgqj/"/>
     <id>https://sfwani.github.io/advisories/ghsa-jc26-22qp-cgqj/</id>
     <published>2026-09-14T00:00:00Z</published>
     <updated>2026-09-14T00:00:00Z</updated>
-    <summary>Supervisor workload API lacks cross-tenant authentication. trigger.dev, CVSS 7.9 High, CWE-306 Missing authentication. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+    <summary>Missing authorization in the workload API allows interference with other deployments&#x27; runs. Trigger.dev Self-Hosted, CVSS 7.9 High, CWE-306 Missing authentication. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
   </entry>
   <entry>
     <title>CVE-2026-73301: Budibase: Missing RBAC on GET /api/global/groups allows BASIC users to enumerate all tenant groups and role mappings</title>
