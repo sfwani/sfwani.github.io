@@ -6,15 +6,15 @@ seo_title: "Sanaan Fayaz Wani - Security Engineer and vulnerability researcher"
 role: "Security Engineer at Amazon, bringing agentic AI into identity and access management. Independent vulnerability research across open source infrastructure."
 description: Vulnerability research on AI agent frameworks and LLM infrastructure. Assigned CVEs and published, credited advisories, each with root cause, reproduction and fix.
 permalink: /
-last_modified_at: 2026-12-04T15:17:49+00:00
+last_modified_at: 2026-12-10T23:26:46+00:00
 ---
 
 <div class="figs-lead g">
 <!-- COUNTERS:START -->
 
       <ul class="figs">
-        <li class="fig"><b>12</b><span>CVEs assigned</span></li>
-        <li class="fig"><b>29</b><span>Advisories published</span></li>
+        <li class="fig"><b>13</b><span>CVEs assigned</span></li>
+        <li class="fig"><b>30</b><span>Advisories published</span></li>
         <li class="fig"><b>20</b><span>Projects credited</span></li>
         <li class="fig"><b>250</b><span>Reports filed</span></li>
         <li class="fig"><b>80</b><span>Projects audited</span></li>
@@ -64,7 +64,7 @@ last_modified_at: 2026-12-04T15:17:49+00:00
         <a class="card" data-sev="high" href="/advisories/ghsa-5mc6-2qfj-59cg/"><div class="card-top"><span class="card-score">8.8</span><span class="card-sev">High</span></div><div class="card-proj">opik</div><p class="card-hook">Opik SDKs render Jinja2/Nunjucks prompt templates without a sandbox, allowing code execution</p><div class="card-foot"><span class="card-cls">Code injection</span><span class="card-cwe">CWE-94</span><span class="k-ghsa">GHSA</span></div></a>
         <a class="card" data-sev="high" href="/advisories/cve-2026-45675/"><div class="card-top"><span class="card-score">8.1</span><span class="card-sev">High</span></div><div class="card-proj">open-webui</div><p class="card-hook">LDAP and OAuth First-User Race Condition Allows Multiple Admin Accounts</p><div class="card-foot"><span class="card-cls">Privilege escalation</span><span class="card-cwe">CWE-269</span><span class="k-cve">CVE</span></div></a>
         <a class="card" data-sev="high" href="/advisories/ghsa-hxvp-ff3g-qcj7/"><div class="card-top"><span class="card-score">8.8</span><span class="card-sev">High</span></div><div class="card-proj">@vendure/core</div><p class="card-hook">Low-privilege administrator can read password-reset / verification / email-change tokens from Job.data and take over any customer account (cross-channel)</p><div class="card-foot"><span class="card-cls">Information disclosure</span><span class="card-cwe">CWE-200</span><span class="k-ghsa">GHSA</span></div></a>
-        <a class="card card--all" href="/advisories/"><div class="all-top"><span class="all-n">29</span><span class="all-tag">Record</span></div><div class="all-title">The full record</div><div class="all-s">Every published advisory, each with its CVSS base vector, weakness class and writeup.</div><span class="all-go">Browse all advisories &rarr;</span></a>
+        <a class="card card--all" href="/advisories/"><div class="all-top"><span class="all-n">30</span><span class="all-tag">Record</span></div><div class="all-title">The full record</div><div class="all-s">Every published advisory, each with its CVSS base vector, weakness class and writeup.</div><span class="all-go">Browse all advisories &rarr;</span></a>
       </div>
 
 <!-- ADVISORIES:END -->

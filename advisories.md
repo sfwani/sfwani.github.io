@@ -6,13 +6,13 @@ seo_title: "Published security advisories credited to Sanaan Fayaz Wani"
 role: "Every advisory below is published and credited. Reports still in coordinated disclosure are not listed, named or hinted at until the maintainer publishes them."
 description: Published security advisories credited to Sanaan Fayaz Wani, with CVSS base vectors, weakness classes and full writeups.
 permalink: /advisories/
-last_modified_at: 2026-12-04T15:17:49+00:00
+last_modified_at: 2026-12-10T23:26:46+00:00
 ---
 
 <section class="sec g" id="advisories" aria-labelledby="h-adv">
       <div class="sec-head">
         <div class="sec-title">
-          <p class="idx">29</p>
+          <p class="idx">30</p>
           <h2 id="h-adv">Full record</h2>
         </div>
         <p class="sec-sub">Every entry is published and credited. Ordered by CVSS base score. Each row opens to the base vector in plain language, what to do, and how long disclosure took.</p>
@@ -182,6 +182,18 @@ last_modified_at: 2026-12-04T15:17:49+00:00
             <tr role="row" class="peek" id="peek-12" data-sev="high" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>no account</em> and no user interaction, if they can defeat a protection or obtain a target-specific secret, can <em>read and change sensitive data</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to 4.5.6</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>60 days</b><small>Reported privately 2026-05-22, published 2026-07-21</small></div><a class="pk-a" href="/advisories/ghsa-pqxw-g93w-hj9x/">Read the writeup &rarr;</a></div></td></tr>
             <tr role="row" data-sev="high">
               <th role="rowheader" scope="row" class="c-nr">13</th>
+              <td role="cell" class="c-id"><a href="/advisories/cve-2026-126195/">CVE-2026-126195</a></td>
+              <td role="cell" class="c-pkg">ray</td>
+              <td role="cell" class="c-sc">8.0</td>
+              <td role="cell" class="c-sev sev-high">High</td>
+              <td role="cell" class="c-cls">Unsafe deserialization</td>
+              <td role="cell" class="c-cwe">502</td>
+              <td role="cell" class="c-vec"><span class="vm-s">v3.1</span><span class="vm"><i>AV</i><b>N</b></span><span class="vm"><i>AC</i><b>L</b></span><span class="vm"><i>PR</i><b>L</b></span><span class="vm"><i>UI</i><b>R</b></span><span class="vm"><i>S</i><b>U</b></span><span class="vm"><i>C</i><b>H</b></span><span class="vm"><i>I</i><b>H</b></span><span class="vm"><i>A</i><b>H</b></span></td>
+              <td role="cell" class="c-pub">2026-12-03</td>
+            </tr>
+            <tr role="row" class="peek" id="peek-13" data-sev="high" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>a low-privilege account</em>, if a user takes some action, can <em>read and change sensitive data and make it unavailable</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to 2.57.0</b></div><div class="pk-f"><span class="k-lab">Published</span><b>2026-12-03</b><small>Published by the maintainer</small></div><a class="pk-a" href="/advisories/cve-2026-126195/">Read the writeup &rarr;</a></div></td></tr>
+            <tr role="row" data-sev="high">
+              <th role="rowheader" scope="row" class="c-nr">14</th>
               <td role="cell" class="c-id"><a href="/advisories/ghsa-jc26-22qp-cgqj/">GHSA-jc26-22qp-cgqj</a></td>
               <td role="cell" class="c-pkg">Trigger.dev Self-Hosted</td>
               <td role="cell" class="c-sc">7.9</td>
@@ -191,9 +203,9 @@ last_modified_at: 2026-12-04T15:17:49+00:00
               <td role="cell" class="c-vec"><span class="vm-s">v3.1</span><span class="vm"><i>AV</i><b>A</b></span><span class="vm"><i>AC</i><b>H</b></span><span class="vm"><i>PR</i><b>L</b></span><span class="vm"><i>UI</i><b>N</b></span><span class="vm"><i>S</i><b>C</b></span><span class="vm"><i>C</i><b>H</b></span><span class="vm"><i>I</i><b>H</b></span><span class="vm"><i>A</i><b>L</b></span></td>
               <td role="cell" class="c-pub">2026-09-14</td>
             </tr>
-            <tr role="row" class="peek" id="peek-13" data-sev="high" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone on an adjacent network</em>, with <em>a low-privilege account</em> and no user interaction, given conditions outside the attacker's control, can <em>read and change sensitive data and degrade its availability</em>, and <em>the impact reaches beyond the vulnerable component</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to 4.9.0</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>115 days</b><small>Reported privately 2026-05-22, published 2026-09-14</small></div><a class="pk-a" href="/advisories/ghsa-jc26-22qp-cgqj/">Read the writeup &rarr;</a></div></td></tr>
+            <tr role="row" class="peek" id="peek-14" data-sev="high" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone on an adjacent network</em>, with <em>a low-privilege account</em> and no user interaction, given conditions outside the attacker's control, can <em>read and change sensitive data and degrade its availability</em>, and <em>the impact reaches beyond the vulnerable component</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to 4.9.0</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>115 days</b><small>Reported privately 2026-05-22, published 2026-09-14</small></div><a class="pk-a" href="/advisories/ghsa-jc26-22qp-cgqj/">Read the writeup &rarr;</a></div></td></tr>
             <tr role="row" data-sev="high">
-              <th role="rowheader" scope="row" class="c-nr">14</th>
+              <th role="rowheader" scope="row" class="c-nr">15</th>
               <td role="cell" class="c-id"><a href="/advisories/ghsa-3c52-v5v2-3r56/">GHSA-3c52-v5v2-3r56</a></td>
               <td role="cell" class="c-pkg">budibase</td>
               <td role="cell" class="c-sc">7.7</td>
@@ -203,9 +215,9 @@ last_modified_at: 2026-12-04T15:17:49+00:00
               <td role="cell" class="c-vec"><span class="vm-s">v3.1</span><span class="vm"><i>AV</i><b>N</b></span><span class="vm"><i>AC</i><b>L</b></span><span class="vm"><i>PR</i><b>L</b></span><span class="vm"><i>UI</i><b>N</b></span><span class="vm"><i>S</i><b>C</b></span><span class="vm"><i>C</i><b>H</b></span><span class="vm"><i>I</i><b>N</b></span><span class="vm"><i>A</i><b>N</b></span></td>
               <td role="cell" class="c-pub">2026-09-17</td>
             </tr>
-            <tr role="row" class="peek" id="peek-14" data-sev="high" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>a low-privilege account</em> and no user interaction, can <em>read sensitive data</em>, and <em>the impact reaches beyond the vulnerable component</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade past 3.41.0</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>118 days</b><small>Reported privately 2026-05-22, published 2026-09-17</small></div><a class="pk-a" href="/advisories/ghsa-3c52-v5v2-3r56/">Read the writeup &rarr;</a></div></td></tr>
+            <tr role="row" class="peek" id="peek-15" data-sev="high" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>a low-privilege account</em> and no user interaction, can <em>read sensitive data</em>, and <em>the impact reaches beyond the vulnerable component</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade past 3.41.0</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>118 days</b><small>Reported privately 2026-05-22, published 2026-09-17</small></div><a class="pk-a" href="/advisories/ghsa-3c52-v5v2-3r56/">Read the writeup &rarr;</a></div></td></tr>
             <tr role="row" data-sev="high">
-              <th role="rowheader" scope="row" class="c-nr">15</th>
+              <th role="rowheader" scope="row" class="c-nr">16</th>
               <td role="cell" class="c-id"><a href="/advisories/cve-2026-56673/">CVE-2026-56673</a></td>
               <td role="cell" class="c-pkg">ComfyUI</td>
               <td role="cell" class="c-sc">7.5</td>
@@ -215,9 +227,9 @@ last_modified_at: 2026-12-04T15:17:49+00:00
               <td role="cell" class="c-vec"><span class="vm-s">v3.1</span><span class="vm"><i>AV</i><b>N</b></span><span class="vm"><i>AC</i><b>L</b></span><span class="vm"><i>PR</i><b>N</b></span><span class="vm"><i>UI</i><b>N</b></span><span class="vm"><i>S</i><b>U</b></span><span class="vm"><i>C</i><b>H</b></span><span class="vm"><i>I</i><b>N</b></span><span class="vm"><i>A</i><b>N</b></span></td>
               <td role="cell" class="c-pub">2026-07-15</td>
             </tr>
-            <tr role="row" class="peek" id="peek-15" data-sev="high" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>no account</em> and no user interaction, can <em>read sensitive data</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to 0.28.0</b></div><div class="pk-f"><span class="k-lab">Published</span><b>2026-07-15</b><small>Published by the maintainer</small></div><a class="pk-a" href="/advisories/cve-2026-56673/">Read the writeup &rarr;</a></div></td></tr>
+            <tr role="row" class="peek" id="peek-16" data-sev="high" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>no account</em> and no user interaction, can <em>read sensitive data</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to 0.28.0</b></div><div class="pk-f"><span class="k-lab">Published</span><b>2026-07-15</b><small>Published by the maintainer</small></div><a class="pk-a" href="/advisories/cve-2026-56673/">Read the writeup &rarr;</a></div></td></tr>
             <tr role="row" data-sev="high">
-              <th role="rowheader" scope="row" class="c-nr">16</th>
+              <th role="rowheader" scope="row" class="c-nr">17</th>
               <td role="cell" class="c-id"><a href="/advisories/cve-2026-56671/">CVE-2026-56671</a></td>
               <td role="cell" class="c-pkg">ComfyUI</td>
               <td role="cell" class="c-sc">7.5</td>
@@ -227,9 +239,9 @@ last_modified_at: 2026-12-04T15:17:49+00:00
               <td role="cell" class="c-vec"><span class="vm-s">v3.1</span><span class="vm"><i>AV</i><b>N</b></span><span class="vm"><i>AC</i><b>L</b></span><span class="vm"><i>PR</i><b>N</b></span><span class="vm"><i>UI</i><b>N</b></span><span class="vm"><i>S</i><b>U</b></span><span class="vm"><i>C</i><b>H</b></span><span class="vm"><i>I</i><b>N</b></span><span class="vm"><i>A</i><b>N</b></span></td>
               <td role="cell" class="c-pub">2026-07-15</td>
             </tr>
-            <tr role="row" class="peek" id="peek-16" data-sev="high" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>no account</em> and no user interaction, can <em>read sensitive data</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to 0.28.0</b></div><div class="pk-f"><span class="k-lab">Published</span><b>2026-07-15</b><small>Published by the maintainer</small></div><a class="pk-a" href="/advisories/cve-2026-56671/">Read the writeup &rarr;</a></div></td></tr>
+            <tr role="row" class="peek" id="peek-17" data-sev="high" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>no account</em> and no user interaction, can <em>read sensitive data</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to 0.28.0</b></div><div class="pk-f"><span class="k-lab">Published</span><b>2026-07-15</b><small>Published by the maintainer</small></div><a class="pk-a" href="/advisories/cve-2026-56671/">Read the writeup &rarr;</a></div></td></tr>
             <tr role="row" data-sev="high">
-              <th role="rowheader" scope="row" class="c-nr">17</th>
+              <th role="rowheader" scope="row" class="c-nr">18</th>
               <td role="cell" class="c-id"><a href="/advisories/cve-2026-59714/">CVE-2026-59714</a></td>
               <td role="cell" class="c-pkg">open-webui</td>
               <td role="cell" class="c-sc">7.1</td>
@@ -239,9 +251,9 @@ last_modified_at: 2026-12-04T15:17:49+00:00
               <td role="cell" class="c-vec"><span class="vm-s">v3.1</span><span class="vm"><i>AV</i><b>N</b></span><span class="vm"><i>AC</i><b>L</b></span><span class="vm"><i>PR</i><b>L</b></span><span class="vm"><i>UI</i><b>N</b></span><span class="vm"><i>S</i><b>U</b></span><span class="vm"><i>C</i><b>N</b></span><span class="vm"><i>I</i><b>H</b></span><span class="vm"><i>A</i><b>L</b></span></td>
               <td role="cell" class="c-pub">2026-07-02</td>
             </tr>
-            <tr role="row" class="peek" id="peek-17" data-sev="high" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>a low-privilege account</em> and no user interaction, can <em>change data with serious effect and degrade its availability</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to 0.10.0</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>49 days</b><small>Reported privately 2026-05-14, published 2026-07-02</small></div><a class="pk-a" href="/advisories/cve-2026-59714/">Read the writeup &rarr;</a></div></td></tr>
+            <tr role="row" class="peek" id="peek-18" data-sev="high" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>a low-privilege account</em> and no user interaction, can <em>change data with serious effect and degrade its availability</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to 0.10.0</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>49 days</b><small>Reported privately 2026-05-14, published 2026-07-02</small></div><a class="pk-a" href="/advisories/cve-2026-59714/">Read the writeup &rarr;</a></div></td></tr>
             <tr role="row" data-sev="high">
-              <th role="rowheader" scope="row" class="c-nr">18</th>
+              <th role="rowheader" scope="row" class="c-nr">19</th>
               <td role="cell" class="c-id"><a href="/advisories/ghsa-w677-p6hx-85vw/">GHSA-w677-p6hx-85vw</a></td>
               <td role="cell" class="c-pkg">teableio/teable</td>
               <td role="cell" class="c-sc">7.1</td>
@@ -251,9 +263,9 @@ last_modified_at: 2026-12-04T15:17:49+00:00
               <td role="cell" class="c-vec"><span class="vm-s">v3.1</span><span class="vm"><i>AV</i><b>N</b></span><span class="vm"><i>AC</i><b>L</b></span><span class="vm"><i>PR</i><b>L</b></span><span class="vm"><i>UI</i><b>N</b></span><span class="vm"><i>S</i><b>U</b></span><span class="vm"><i>C</i><b>H</b></span><span class="vm"><i>I</i><b>L</b></span><span class="vm"><i>A</i><b>N</b></span></td>
               <td role="cell" class="c-pub">2026-10-13</td>
             </tr>
-            <tr role="row" class="peek" id="peek-18" data-sev="high" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>a low-privilege account</em> and no user interaction, can <em>read sensitive data and change some data</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to release.2026-10-12T12-45-53Z.3331</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>38 days</b><small>Reported privately 2026-09-05, published 2026-10-13</small></div><a class="pk-a" href="/advisories/ghsa-w677-p6hx-85vw/">Read the writeup &rarr;</a></div></td></tr>
+            <tr role="row" class="peek" id="peek-19" data-sev="high" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>a low-privilege account</em> and no user interaction, can <em>read sensitive data and change some data</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to release.2026-10-12T12-45-53Z.3331</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>38 days</b><small>Reported privately 2026-09-05, published 2026-10-13</small></div><a class="pk-a" href="/advisories/ghsa-w677-p6hx-85vw/">Read the writeup &rarr;</a></div></td></tr>
             <tr role="row" data-sev="medium">
-              <th role="rowheader" scope="row" class="c-nr">19</th>
+              <th role="rowheader" scope="row" class="c-nr">20</th>
               <td role="cell" class="c-id"><a href="/advisories/ghsa-8p4j-2mm9-rh78/">GHSA-8p4j-2mm9-rh78</a></td>
               <td role="cell" class="c-pkg">Tracecat</td>
               <td role="cell" class="c-sc">6.5</td>
@@ -263,9 +275,9 @@ last_modified_at: 2026-12-04T15:17:49+00:00
               <td role="cell" class="c-vec"><span class="vm-s">v3.1</span><span class="vm"><i>AV</i><b>N</b></span><span class="vm"><i>AC</i><b>L</b></span><span class="vm"><i>PR</i><b>L</b></span><span class="vm"><i>UI</i><b>N</b></span><span class="vm"><i>S</i><b>U</b></span><span class="vm"><i>C</i><b>H</b></span><span class="vm"><i>I</i><b>N</b></span><span class="vm"><i>A</i><b>N</b></span></td>
               <td role="cell" class="c-pub">2026-09-20</td>
             </tr>
-            <tr role="row" class="peek" id="peek-19" data-sev="medium" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>a low-privilege account</em> and no user interaction, can <em>read sensitive data</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to 1.0.0-beta.52-rc.3</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>115 days</b><small>Reported privately 2026-05-28, published 2026-09-20</small></div><a class="pk-a" href="/advisories/ghsa-8p4j-2mm9-rh78/">Read the writeup &rarr;</a></div></td></tr>
+            <tr role="row" class="peek" id="peek-20" data-sev="medium" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>a low-privilege account</em> and no user interaction, can <em>read sensitive data</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to 1.0.0-beta.52-rc.3</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>115 days</b><small>Reported privately 2026-05-28, published 2026-09-20</small></div><a class="pk-a" href="/advisories/ghsa-8p4j-2mm9-rh78/">Read the writeup &rarr;</a></div></td></tr>
             <tr role="row" data-sev="medium">
-              <th role="rowheader" scope="row" class="c-nr">20</th>
+              <th role="rowheader" scope="row" class="c-nr">21</th>
               <td role="cell" class="c-id"><a href="/advisories/cve-2026-53577/">CVE-2026-53577</a></td>
               <td role="cell" class="c-pkg">io.kestra:kestra</td>
               <td role="cell" class="c-sc">6.5</td>
@@ -275,9 +287,9 @@ last_modified_at: 2026-12-04T15:17:49+00:00
               <td role="cell" class="c-vec"><span class="vm-s">v3.1</span><span class="vm"><i>AV</i><b>N</b></span><span class="vm"><i>AC</i><b>L</b></span><span class="vm"><i>PR</i><b>L</b></span><span class="vm"><i>UI</i><b>N</b></span><span class="vm"><i>S</i><b>U</b></span><span class="vm"><i>C</i><b>H</b></span><span class="vm"><i>I</i><b>N</b></span><span class="vm"><i>A</i><b>N</b></span></td>
               <td role="cell" class="c-pub">2026-06-03</td>
             </tr>
-            <tr role="row" class="peek" id="peek-20" data-sev="medium" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>a low-privilege account</em> and no user interaction, can <em>read sensitive data</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Fixed in 1.0.45 or 1.3.21</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>12 days</b><small>Reported privately 2026-05-22, published 2026-06-03</small></div><a class="pk-a" href="/advisories/cve-2026-53577/">Read the writeup &rarr;</a></div></td></tr>
+            <tr role="row" class="peek" id="peek-21" data-sev="medium" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>a low-privilege account</em> and no user interaction, can <em>read sensitive data</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Fixed in 1.0.45 or 1.3.21</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>12 days</b><small>Reported privately 2026-05-22, published 2026-06-03</small></div><a class="pk-a" href="/advisories/cve-2026-53577/">Read the writeup &rarr;</a></div></td></tr>
             <tr role="row" data-sev="medium">
-              <th role="rowheader" scope="row" class="c-nr">21</th>
+              <th role="rowheader" scope="row" class="c-nr">22</th>
               <td role="cell" class="c-id"><a href="/advisories/ghsa-jcc2-3vff-7867/">GHSA-jcc2-3vff-7867</a></td>
               <td role="cell" class="c-pkg">nocodb</td>
               <td role="cell" class="c-sc">6.5</td>
@@ -287,9 +299,9 @@ last_modified_at: 2026-12-04T15:17:49+00:00
               <td role="cell" class="c-vec"><span class="vm-s">v3.1</span><span class="vm"><i>AV</i><b>N</b></span><span class="vm"><i>AC</i><b>L</b></span><span class="vm"><i>PR</i><b>L</b></span><span class="vm"><i>UI</i><b>N</b></span><span class="vm"><i>S</i><b>U</b></span><span class="vm"><i>C</i><b>H</b></span><span class="vm"><i>I</i><b>N</b></span><span class="vm"><i>A</i><b>N</b></span></td>
               <td role="cell" class="c-pub">2026-11-02</td>
             </tr>
-            <tr role="row" class="peek" id="peek-21" data-sev="medium" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>a low-privilege account</em> and no user interaction, can <em>read sensitive data</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to 2026.10.1</b></div><div class="pk-f"><span class="k-lab">Published</span><b>2026-11-02</b><small>Published by the maintainer</small></div><a class="pk-a" href="/advisories/ghsa-jcc2-3vff-7867/">Read the writeup &rarr;</a></div></td></tr>
+            <tr role="row" class="peek" id="peek-22" data-sev="medium" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>a low-privilege account</em> and no user interaction, can <em>read sensitive data</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to 2026.10.1</b></div><div class="pk-f"><span class="k-lab">Published</span><b>2026-11-02</b><small>Published by the maintainer</small></div><a class="pk-a" href="/advisories/ghsa-jcc2-3vff-7867/">Read the writeup &rarr;</a></div></td></tr>
             <tr role="row" data-sev="medium">
-              <th role="rowheader" scope="row" class="c-nr">22</th>
+              <th role="rowheader" scope="row" class="c-nr">23</th>
               <td role="cell" class="c-id"><a href="/advisories/ghsa-jvm6-86c5-f8j8/">GHSA-jvm6-86c5-f8j8</a></td>
               <td role="cell" class="c-pkg">teableio/teable</td>
               <td role="cell" class="c-sc">6.5</td>
@@ -299,9 +311,9 @@ last_modified_at: 2026-12-04T15:17:49+00:00
               <td role="cell" class="c-vec"><span class="vm-s">v3.1</span><span class="vm"><i>AV</i><b>N</b></span><span class="vm"><i>AC</i><b>L</b></span><span class="vm"><i>PR</i><b>L</b></span><span class="vm"><i>UI</i><b>N</b></span><span class="vm"><i>S</i><b>U</b></span><span class="vm"><i>C</i><b>H</b></span><span class="vm"><i>I</i><b>N</b></span><span class="vm"><i>A</i><b>N</b></span></td>
               <td role="cell" class="c-pub">2026-10-13</td>
             </tr>
-            <tr role="row" class="peek" id="peek-22" data-sev="medium" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>a low-privilege account</em> and no user interaction, can <em>read sensitive data</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to release.2026-10-12T12-45-53Z.3331</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>39 days</b><small>Reported privately 2026-09-04, published 2026-10-13</small></div><a class="pk-a" href="/advisories/ghsa-jvm6-86c5-f8j8/">Read the writeup &rarr;</a></div></td></tr>
+            <tr role="row" class="peek" id="peek-23" data-sev="medium" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>a low-privilege account</em> and no user interaction, can <em>read sensitive data</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to release.2026-10-12T12-45-53Z.3331</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>39 days</b><small>Reported privately 2026-09-04, published 2026-10-13</small></div><a class="pk-a" href="/advisories/ghsa-jvm6-86c5-f8j8/">Read the writeup &rarr;</a></div></td></tr>
             <tr role="row" data-sev="medium">
-              <th role="rowheader" scope="row" class="c-nr">23</th>
+              <th role="rowheader" scope="row" class="c-nr">24</th>
               <td role="cell" class="c-id"><a href="/advisories/cve-2026-63342/">CVE-2026-63342</a></td>
               <td role="cell" class="c-pkg">github.com/<wbr>hatchet-dev/<wbr>hatchet</td>
               <td role="cell" class="c-sc">6.3</td>
@@ -311,9 +323,9 @@ last_modified_at: 2026-12-04T15:17:49+00:00
               <td role="cell" class="c-vec"><span class="vm-s">v3.1</span><span class="vm"><i>AV</i><b>N</b></span><span class="vm"><i>AC</i><b>H</b></span><span class="vm"><i>PR</i><b>L</b></span><span class="vm"><i>UI</i><b>N</b></span><span class="vm"><i>S</i><b>C</b></span><span class="vm"><i>C</i><b>H</b></span><span class="vm"><i>I</i><b>N</b></span><span class="vm"><i>A</i><b>N</b></span></td>
               <td role="cell" class="c-pub">2026-06-30</td>
             </tr>
-            <tr role="row" class="peek" id="peek-23" data-sev="medium" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>a low-privilege account</em> and no user interaction, given conditions outside the attacker's control, can <em>read sensitive data</em>, and <em>the impact reaches beyond the vulnerable component</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to 0.91.1</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>39 days</b><small>Reported privately 2026-05-22, published 2026-06-30</small></div><a class="pk-a" href="/advisories/cve-2026-63342/">Read the writeup &rarr;</a></div></td></tr>
+            <tr role="row" class="peek" id="peek-24" data-sev="medium" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>a low-privilege account</em> and no user interaction, given conditions outside the attacker's control, can <em>read sensitive data</em>, and <em>the impact reaches beyond the vulnerable component</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to 0.91.1</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>39 days</b><small>Reported privately 2026-05-22, published 2026-06-30</small></div><a class="pk-a" href="/advisories/cve-2026-63342/">Read the writeup &rarr;</a></div></td></tr>
             <tr role="row" data-sev="medium">
-              <th role="rowheader" scope="row" class="c-nr">24</th>
+              <th role="rowheader" scope="row" class="c-nr">25</th>
               <td role="cell" class="c-id"><a href="/advisories/ghsa-59h8-w5q6-mfmp/">GHSA-59h8-w5q6-mfmp</a></td>
               <td role="cell" class="c-pkg">trigger.dev</td>
               <td role="cell" class="c-sc">5.3</td>
@@ -323,9 +335,9 @@ last_modified_at: 2026-12-04T15:17:49+00:00
               <td role="cell" class="c-vec"><span class="vm-s">v3.1</span><span class="vm"><i>AV</i><b>N</b></span><span class="vm"><i>AC</i><b>L</b></span><span class="vm"><i>PR</i><b>N</b></span><span class="vm"><i>UI</i><b>N</b></span><span class="vm"><i>S</i><b>U</b></span><span class="vm"><i>C</i><b>N</b></span><span class="vm"><i>I</i><b>L</b></span><span class="vm"><i>A</i><b>N</b></span></td>
               <td role="cell" class="c-pub">2026-07-21</td>
             </tr>
-            <tr role="row" class="peek" id="peek-24" data-sev="medium" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>no account</em> and no user interaction, can <em>change some data</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to 4.5.5</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>60 days</b><small>Reported privately 2026-05-22, published 2026-07-21</small></div><a class="pk-a" href="/advisories/ghsa-59h8-w5q6-mfmp/">Read the writeup &rarr;</a></div></td></tr>
+            <tr role="row" class="peek" id="peek-25" data-sev="medium" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>no account</em> and no user interaction, can <em>change some data</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to 4.5.5</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>60 days</b><small>Reported privately 2026-05-22, published 2026-07-21</small></div><a class="pk-a" href="/advisories/ghsa-59h8-w5q6-mfmp/">Read the writeup &rarr;</a></div></td></tr>
             <tr role="row" data-sev="medium">
-              <th role="rowheader" scope="row" class="c-nr">25</th>
+              <th role="rowheader" scope="row" class="c-nr">26</th>
               <td role="cell" class="c-id"><a href="/advisories/cve-2026-73301/">CVE-2026-73301</a></td>
               <td role="cell" class="c-pkg">@budibase/server</td>
               <td role="cell" class="c-sc">4.3</td>
@@ -335,9 +347,9 @@ last_modified_at: 2026-12-04T15:17:49+00:00
               <td role="cell" class="c-vec"><span class="vm-s">v3.1</span><span class="vm"><i>AV</i><b>N</b></span><span class="vm"><i>AC</i><b>L</b></span><span class="vm"><i>PR</i><b>L</b></span><span class="vm"><i>UI</i><b>N</b></span><span class="vm"><i>S</i><b>U</b></span><span class="vm"><i>C</i><b>L</b></span><span class="vm"><i>I</i><b>N</b></span><span class="vm"><i>A</i><b>N</b></span></td>
               <td role="cell" class="c-pub">2026-07-22</td>
             </tr>
-            <tr role="row" class="peek" id="peek-25" data-sev="medium" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>a low-privilege account</em> and no user interaction, can <em>read some data</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b class="quiet">No fix listed</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>61 days</b><small>Reported privately 2026-05-22, published 2026-07-22</small></div><a class="pk-a" href="/advisories/cve-2026-73301/">Read the writeup &rarr;</a></div></td></tr>
+            <tr role="row" class="peek" id="peek-26" data-sev="medium" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>a low-privilege account</em> and no user interaction, can <em>read some data</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b class="quiet">No fix listed</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>61 days</b><small>Reported privately 2026-05-22, published 2026-07-22</small></div><a class="pk-a" href="/advisories/cve-2026-73301/">Read the writeup &rarr;</a></div></td></tr>
             <tr role="row" data-sev="medium">
-              <th role="rowheader" scope="row" class="c-nr">26</th>
+              <th role="rowheader" scope="row" class="c-nr">27</th>
               <td role="cell" class="c-id"><a href="/advisories/ghsa-64mc-4p6f-r7x9/">GHSA-64mc-4p6f-r7x9</a></td>
               <td role="cell" class="c-pkg">vaultwarden</td>
               <td role="cell" class="c-sc">4.3</td>
@@ -347,9 +359,9 @@ last_modified_at: 2026-12-04T15:17:49+00:00
               <td role="cell" class="c-vec"><span class="vm-s">v3.1</span><span class="vm"><i>AV</i><b>N</b></span><span class="vm"><i>AC</i><b>L</b></span><span class="vm"><i>PR</i><b>L</b></span><span class="vm"><i>UI</i><b>N</b></span><span class="vm"><i>S</i><b>U</b></span><span class="vm"><i>C</i><b>L</b></span><span class="vm"><i>I</i><b>N</b></span><span class="vm"><i>A</i><b>N</b></span></td>
               <td role="cell" class="c-pub">2026-10-28</td>
             </tr>
-            <tr role="row" class="peek" id="peek-26" data-sev="medium" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>a low-privilege account</em> and no user interaction, can <em>read some data</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to 1.37.4</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>41 days</b><small>Reported privately 2026-09-17, published 2026-10-28</small></div><a class="pk-a" href="/advisories/ghsa-64mc-4p6f-r7x9/">Read the writeup &rarr;</a></div></td></tr>
+            <tr role="row" class="peek" id="peek-27" data-sev="medium" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>a low-privilege account</em> and no user interaction, can <em>read some data</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to 1.37.4</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>41 days</b><small>Reported privately 2026-09-17, published 2026-10-28</small></div><a class="pk-a" href="/advisories/ghsa-64mc-4p6f-r7x9/">Read the writeup &rarr;</a></div></td></tr>
             <tr role="row" data-sev="low">
-              <th role="rowheader" scope="row" class="c-nr">27</th>
+              <th role="rowheader" scope="row" class="c-nr">28</th>
               <td role="cell" class="c-id"><a href="/advisories/ghsa-xf86-hfpm-92xr/">GHSA-xf86-hfpm-92xr</a></td>
               <td role="cell" class="c-pkg">directus</td>
               <td role="cell" class="c-sc">3.1</td>
@@ -359,9 +371,9 @@ last_modified_at: 2026-12-04T15:17:49+00:00
               <td role="cell" class="c-vec"><span class="vm-s">v3.1</span><span class="vm"><i>AV</i><b>N</b></span><span class="vm"><i>AC</i><b>H</b></span><span class="vm"><i>PR</i><b>L</b></span><span class="vm"><i>UI</i><b>N</b></span><span class="vm"><i>S</i><b>U</b></span><span class="vm"><i>C</i><b>L</b></span><span class="vm"><i>I</i><b>N</b></span><span class="vm"><i>A</i><b>N</b></span></td>
               <td role="cell" class="c-pub">2026-10-19</td>
             </tr>
-            <tr role="row" class="peek" id="peek-27" data-sev="low" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>a low-privilege account</em> and no user interaction, given conditions outside the attacker's control, can <em>read some data</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to 12.3.0</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>150 days</b><small>Reported privately 2026-05-22, published 2026-10-19</small></div><a class="pk-a" href="/advisories/ghsa-xf86-hfpm-92xr/">Read the writeup &rarr;</a></div></td></tr>
+            <tr role="row" class="peek" id="peek-28" data-sev="low" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>a low-privilege account</em> and no user interaction, given conditions outside the attacker's control, can <em>read some data</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to 12.3.0</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>150 days</b><small>Reported privately 2026-05-22, published 2026-10-19</small></div><a class="pk-a" href="/advisories/ghsa-xf86-hfpm-92xr/">Read the writeup &rarr;</a></div></td></tr>
             <tr role="row" data-sev="low">
-              <th role="rowheader" scope="row" class="c-nr">28</th>
+              <th role="rowheader" scope="row" class="c-nr">29</th>
               <td role="cell" class="c-id"><a href="/advisories/cve-2026-59715/">CVE-2026-59715</a></td>
               <td role="cell" class="c-pkg">open-webui</td>
               <td role="cell" class="c-sc">3.1</td>
@@ -371,9 +383,9 @@ last_modified_at: 2026-12-04T15:17:49+00:00
               <td role="cell" class="c-vec"><span class="vm-s">v3.1</span><span class="vm"><i>AV</i><b>N</b></span><span class="vm"><i>AC</i><b>H</b></span><span class="vm"><i>PR</i><b>L</b></span><span class="vm"><i>UI</i><b>N</b></span><span class="vm"><i>S</i><b>U</b></span><span class="vm"><i>C</i><b>N</b></span><span class="vm"><i>I</i><b>L</b></span><span class="vm"><i>A</i><b>N</b></span></td>
               <td role="cell" class="c-pub">2026-07-02</td>
             </tr>
-            <tr role="row" class="peek" id="peek-28" data-sev="low" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>a low-privilege account</em> and no user interaction, given conditions outside the attacker's control, can <em>change some data</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to 0.10.0</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>86 days</b><small>Reported privately 2026-04-07, published 2026-07-02</small></div><a class="pk-a" href="/advisories/cve-2026-59715/">Read the writeup &rarr;</a></div></td></tr>
+            <tr role="row" class="peek" id="peek-29" data-sev="low" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>a low-privilege account</em> and no user interaction, given conditions outside the attacker's control, can <em>change some data</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to 0.10.0</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>86 days</b><small>Reported privately 2026-04-07, published 2026-07-02</small></div><a class="pk-a" href="/advisories/cve-2026-59715/">Read the writeup &rarr;</a></div></td></tr>
             <tr role="row" data-sev="low">
-              <th role="rowheader" scope="row" class="c-nr">29</th>
+              <th role="rowheader" scope="row" class="c-nr">30</th>
               <td role="cell" class="c-id"><a href="/advisories/ghsa-jmgj-cq6g-6hr2/">GHSA-jmgj-cq6g-6hr2</a></td>
               <td role="cell" class="c-pkg">nocodb</td>
               <td role="cell" class="c-sc">2.7</td>
@@ -383,7 +395,7 @@ last_modified_at: 2026-12-04T15:17:49+00:00
               <td role="cell" class="c-vec"><span class="vm-s">v3.1</span><span class="vm"><i>AV</i><b>N</b></span><span class="vm"><i>AC</i><b>L</b></span><span class="vm"><i>PR</i><b>H</b></span><span class="vm"><i>UI</i><b>N</b></span><span class="vm"><i>S</i><b>U</b></span><span class="vm"><i>C</i><b>N</b></span><span class="vm"><i>I</i><b>L</b></span><span class="vm"><i>A</i><b>N</b></span></td>
               <td role="cell" class="c-pub">2026-11-02</td>
             </tr>
-            <tr role="row" class="peek" id="peek-29" data-sev="low" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>a high-privilege account</em> and no user interaction, can <em>change some data</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to 2026.09.1</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>39 days</b><small>Reported privately 2026-09-24, published 2026-11-02</small></div><a class="pk-a" href="/advisories/ghsa-jmgj-cq6g-6hr2/">Read the writeup &rarr;</a></div></td></tr>
+            <tr role="row" class="peek" id="peek-30" data-sev="low" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"><em>Anyone who can reach it over the network</em>, with <em>a high-privilege account</em> and no user interaction, can <em>change some data</em>.</p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to 2026.09.1</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>39 days</b><small>Reported privately 2026-09-24, published 2026-11-02</small></div><a class="pk-a" href="/advisories/ghsa-jmgj-cq6g-6hr2/">Read the writeup &rarr;</a></div></td></tr>
           </tbody>
         </table>
       </div>
