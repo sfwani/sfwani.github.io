@@ -1,6 +1,6 @@
 # Sanaan Fayaz Wani
 
-> Security Engineer at Amazon working in IAM security and agentic AI, and an independent vulnerability researcher. 13 assigned CVEs and 42 published, credited security advisories against AI agent frameworks and the infrastructure that runs large language models, from 167 advisories filed across 59 open source projects.
+> Security Engineer at Amazon working in IAM security and agentic AI, and an independent vulnerability researcher. 14 assigned CVEs and 49 published, credited security advisories against AI agent frameworks and the infrastructure that runs large language models, from 167 advisories filed across 59 open source projects.
 
 Every advisory below is published and credited to Sanaan Fayaz Wani (GitHub: sfwani). Each page carries the root cause, the vulnerable code, reproduction steps and the fix.
 
@@ -11,16 +11,23 @@ Every advisory below is published and credited to Sanaan Fayaz Wani (GitHub: sfw
 
 ## Published advisories
 
+- [GHSA-2q47-86pq-2x4w](https://sfwani.github.io/advisories/ghsa-2q47-86pq-2x4w/): agenta, 7.3 High, CWE-79. Published 2026-12-16. Advisory of record: https://github.com/Agenta-AI/agenta/security/advisories/GHSA-2q47-86pq-2x4w
+- [GHSA-75mw-h354-ch76](https://sfwani.github.io/advisories/ghsa-75mw-h354-ch76/): agenta, 8.1 High, CWE-287. Published 2026-12-16. Advisory of record: https://github.com/Agenta-AI/agenta/security/advisories/GHSA-75mw-h354-ch76
+- [GHSA-m9g3-hhhh-g2q6](https://sfwani.github.io/advisories/ghsa-m9g3-hhhh-g2q6/): agenta, 8.8 High, CWE-94. Published 2026-12-16. Advisory of record: https://github.com/Agenta-AI/agenta/security/advisories/GHSA-m9g3-hhhh-g2q6
+- [GHSA-8vcf-qp96-h3cw](https://sfwani.github.io/advisories/ghsa-8vcf-qp96-h3cw/): agenta, 9.8 Critical, CWE-1188. Published 2026-12-16. Advisory of record: https://github.com/Agenta-AI/agenta/security/advisories/GHSA-8vcf-qp96-h3cw
+- [CVE-2026-126021](https://sfwani.github.io/advisories/cve-2026-126021/): sglang, 9.8 Critical, CWE-502. Published 2026-12-16. Advisory of record: https://github.com/sgl-project/sglang/security/advisories/GHSA-6c2x-4694-jcfw
 - [GHSA-x8j9-8fmf-r3p7](https://sfwani.github.io/advisories/ghsa-x8j9-8fmf-r3p7/): fastgpt, 6.5 Medium, CWE-400. Published 2026-12-07. Advisory of record: https://github.com/labring/FastGPT/security/advisories/GHSA-x8j9-8fmf-r3p7
 - [GHSA-f8ff-j5hq-jqc9](https://sfwani.github.io/advisories/ghsa-f8ff-j5hq-jqc9/): cognee, 8.8 High, CWE-73. Published 2026-12-05. Advisory of record: https://github.com/topoteretes/cognee/security/advisories/GHSA-f8ff-j5hq-jqc9
 - [CVE-2026-126195](https://sfwani.github.io/advisories/cve-2026-126195/): ray, 8.0 High, CWE-502. Published 2026-12-03. Advisory of record: https://github.com/advisories/GHSA-3pfc-79r8-p8r7
 - [GHSA-vx6g-wggx-mwwv](https://sfwani.github.io/advisories/ghsa-vx6g-wggx-mwwv/): tooljet, 6.5 Medium, CWE-918. Published 2026-12-01. Advisory of record: https://github.com/ToolJet/ToolJet/security/advisories/GHSA-vx6g-wggx-mwwv
+- [GHSA-x3j3-372v-rxpp](https://sfwani.github.io/advisories/ghsa-x3j3-372v-rxpp/): nocodb, 4.3 Medium, CWE-863. Published 2026-11-25. Advisory of record: https://github.com/nocodb/nocodb/security/advisories/GHSA-x3j3-372v-rxpp
 - [GHSA-5vw3-3mvq-x566](https://sfwani.github.io/advisories/ghsa-5vw3-3mvq-x566/): nocodb, 4.3 Medium, CWE-863. Published 2026-11-25. Advisory of record: https://github.com/nocodb/nocodb/security/advisories/GHSA-5vw3-3mvq-x566
 - [GHSA-gjf9-3p3r-9h9c](https://sfwani.github.io/advisories/ghsa-gjf9-3p3r-9h9c/): gpustack, 9.1 Critical, CWE-94. Published 2026-11-11. Advisory of record: https://github.com/gpustack/gpustack/security/advisories/GHSA-gjf9-3p3r-9h9c
 - [GHSA-9vwx-hfm8-g59g](https://sfwani.github.io/advisories/ghsa-9vwx-hfm8-g59g/): gpustack, 8.8 High, CWE-284. Published 2026-11-11. Advisory of record: https://github.com/gpustack/gpustack/security/advisories/GHSA-9vwx-hfm8-g59g
 - [GHSA-9jmg-hx5p-h592](https://sfwani.github.io/advisories/ghsa-9jmg-hx5p-h592/): gpustack, 7.7 High, CWE-200. Published 2026-11-11. Advisory of record: https://github.com/gpustack/gpustack/security/advisories/GHSA-9jmg-hx5p-h592
 - [GHSA-33f6-vcmh-2xfm](https://sfwani.github.io/advisories/ghsa-33f6-vcmh-2xfm/): gpustack, 9.0 Critical, CWE-269. Published 2026-11-11. Advisory of record: https://github.com/gpustack/gpustack/security/advisories/GHSA-33f6-vcmh-2xfm
 - [GHSA-7345-vjfr-2hcx](https://sfwani.github.io/advisories/ghsa-7345-vjfr-2hcx/): gpustack, 7.7 High, CWE-200. Published 2026-11-11. Advisory of record: https://github.com/gpustack/gpustack/security/advisories/GHSA-7345-vjfr-2hcx
+- [GHSA-6c24-hv2c-xgp4](https://sfwani.github.io/advisories/ghsa-6c24-hv2c-xgp4/): gpustack, 5.4 Medium, CWE-862. Published 2026-11-11. Advisory of record: https://github.com/gpustack/gpustack/security/advisories/GHSA-6c24-hv2c-xgp4
 - [GHSA-mp49-qvg2-jp9f](https://sfwani.github.io/advisories/ghsa-mp49-qvg2-jp9f/): gpustack, 6.4 Medium, CWE-862. Published 2026-11-11. Advisory of record: https://github.com/gpustack/gpustack/security/advisories/GHSA-mp49-qvg2-jp9f
 - [GHSA-ff8q-w4m5-4h73](https://sfwani.github.io/advisories/ghsa-ff8q-w4m5-4h73/): gpustack, 6.4 Medium, CWE-441. Published 2026-11-11. Advisory of record: https://github.com/gpustack/gpustack/security/advisories/GHSA-ff8q-w4m5-4h73
 - [GHSA-9w67-hfxr-j8x9](https://sfwani.github.io/advisories/ghsa-9w67-hfxr-j8x9/): tooljet, 5.9 Medium, CWE-613. Published 2026-11-09. Advisory of record: https://github.com/ToolJet/ToolJet/security/advisories/GHSA-9w67-hfxr-j8x9

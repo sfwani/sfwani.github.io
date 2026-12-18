@@ -1,4 +1,8 @@
 {
+ "GHSA-2q47-86pq-2x4w": {
+  "private_report": true,
+  "reported": "2026-11-24"
+ },
  "GHSA-33f6-vcmh-2xfm": {
   "private_report": true,
   "reported": "2026-10-18"
@@ -31,9 +35,17 @@
   "private_report": true,
   "reported": "2026-09-17"
  },
+ "GHSA-6c24-hv2c-xgp4": {
+  "private_report": true,
+  "reported": "2026-10-18"
+ },
  "GHSA-7345-vjfr-2hcx": {
   "private_report": true,
   "reported": "2026-10-18"
+ },
+ "GHSA-75mw-h354-ch76": {
+  "private_report": true,
+  "reported": "2026-11-24"
  },
  "GHSA-8p4j-2mm9-rh78": {
   "private_report": true,
@@ -83,6 +95,10 @@
   "private_report": true,
   "reported": "2026-09-04"
  },
+ "GHSA-m9g3-hhhh-g2q6": {
+  "private_report": true,
+  "reported": "2026-11-24"
+ },
  "GHSA-mp49-qvg2-jp9f": {
   "private_report": true,
   "reported": "2026-10-20"
@@ -114,6 +130,10 @@
  "GHSA-x2ff-v5v8-m75m": {
   "private_report": true,
   "reported": "2026-05-14"
+ },
+ "GHSA-x3j3-372v-rxpp": {
+  "private_report": true,
+  "reported": "2026-09-24"
  },
  "GHSA-x8j9-8fmf-r3p7": {
   "private_report": true,

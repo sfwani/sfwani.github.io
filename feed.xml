@@ -5,8 +5,48 @@
   <link href="https://sfwani.github.io/feed.xml" rel="self"/>
   <link href="https://sfwani.github.io/advisories/"/>
   <id>https://sfwani.github.io/advisories/</id>
-  <updated>2026-12-07T00:00:00Z</updated>
+  <updated>2026-12-16T00:00:00Z</updated>
   <author><name>Sanaan Fayaz Wani</name><uri>https://github.com/sfwani</uri></author>
+  <entry>
+    <title>GHSA-2q47-86pq-2x4w: Stored XSS through trace attachments with an attacker-chosen MIME type</title>
+    <link href="https://sfwani.github.io/advisories/ghsa-2q47-86pq-2x4w/"/>
+    <id>https://sfwani.github.io/advisories/ghsa-2q47-86pq-2x4w/</id>
+    <published>2026-12-16T00:00:00Z</published>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>Stored XSS through trace attachments with an attacker-chosen MIME type. agenta, CVSS 7.3 High, CWE-79 Cross site scripting. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+  </entry>
+  <entry>
+    <title>GHSA-75mw-h354-ch76: Account takeover: email/password sign-up links to an existing account by unverified email</title>
+    <link href="https://sfwani.github.io/advisories/ghsa-75mw-h354-ch76/"/>
+    <id>https://sfwani.github.io/advisories/ghsa-75mw-h354-ch76/</id>
+    <published>2026-12-16T00:00:00Z</published>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>Account takeover: email/password sign-up links to an existing account by unverified email. agenta, CVSS 8.1 High, CWE-287 Authentication bypass. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+  </entry>
+  <entry>
+    <title>GHSA-m9g3-hhhh-g2q6: Read-only Viewer can execute arbitrary Python in the services container through inline evaluator code</title>
+    <link href="https://sfwani.github.io/advisories/ghsa-m9g3-hhhh-g2q6/"/>
+    <id>https://sfwani.github.io/advisories/ghsa-m9g3-hhhh-g2q6/</id>
+    <published>2026-12-16T00:00:00Z</published>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>Read-only Viewer can execute arbitrary Python in the services container through inline evaluator code. agenta, CVSS 8.8 High, CWE-94 Code injection. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+  </entry>
+  <entry>
+    <title>GHSA-8vcf-qp96-h3cw: Default AGENTA_AUTH_KEY &quot;replace-me&quot; grants unauthenticated access to the platform admin API</title>
+    <link href="https://sfwani.github.io/advisories/ghsa-8vcf-qp96-h3cw/"/>
+    <id>https://sfwani.github.io/advisories/ghsa-8vcf-qp96-h3cw/</id>
+    <published>2026-12-16T00:00:00Z</published>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>Default AGENTA_AUTH_KEY &quot;replace-me&quot; grants unauthenticated access to the platform admin API. agenta, CVSS 9.8 Critical, CWE-1188 Insecure default. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+  </entry>
+  <entry>
+    <title>CVE-2026-126021: Remote code execution via user-controlled RIFE frame-interpolation checkpoint (CVE-2026-126021)</title>
+    <link href="https://sfwani.github.io/advisories/cve-2026-126021/"/>
+    <id>https://sfwani.github.io/advisories/cve-2026-126021/</id>
+    <published>2026-12-16T00:00:00Z</published>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>Remote code execution via user-controlled RIFE frame-interpolation checkpoint (CVE-2026-126021). sglang, CVSS 9.8 Critical, CWE-502 Unsafe deserialization. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+  </entry>
   <entry>
     <title>GHSA-x8j9-8fmf-r3p7: Unbounded response decompression (gzip bomb) in FastGPT&#x27;s shared axios client allows authenticated memory-exhaustion DoS</title>
     <link href="https://sfwani.github.io/advisories/ghsa-x8j9-8fmf-r3p7/"/>
@@ -38,6 +78,14 @@
     <published>2026-12-01T00:00:00Z</published>
     <updated>2026-12-01T00:00:00Z</updated>
     <summary>Server-Side Request Forgery (SSRF) Protection Disabled by Default Enables Unauthenticated SSRF via Public Apps. tooljet, CVSS 6.5 Medium, CWE-918 Server side request forgery. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+  </entry>
+  <entry>
+    <title>GHSA-x3j3-372v-rxpp: Locked View Protection Bypass via Internal Batch API</title>
+    <link href="https://sfwani.github.io/advisories/ghsa-x3j3-372v-rxpp/"/>
+    <id>https://sfwani.github.io/advisories/ghsa-x3j3-372v-rxpp/</id>
+    <published>2026-11-25T00:00:00Z</published>
+    <updated>2026-11-25T00:00:00Z</updated>
+    <summary>Locked View Protection Bypass via Internal Batch API. nocodb, CVSS 4.3 Medium, CWE-863 Incorrect authorization. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
   </entry>
   <entry>
     <title>GHSA-5vw3-3mvq-x566: Locked View Protection Bypass via Bulk View Updates</title>
@@ -86,6 +134,14 @@
     <published>2026-11-11T00:00:00Z</published>
     <updated>2026-11-11T00:00:00Z</updated>
     <summary>Cluster read endpoint discloses huggingface_token and registry passwords to any authenticated user. gpustack, CVSS 7.7 High, CWE-200 Information disclosure. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+  </entry>
+  <entry>
+    <title>GHSA-6c24-hv2c-xgp4: Any authenticated user can overwrite the platform-wide metrics configuration</title>
+    <link href="https://sfwani.github.io/advisories/ghsa-6c24-hv2c-xgp4/"/>
+    <id>https://sfwani.github.io/advisories/ghsa-6c24-hv2c-xgp4/</id>
+    <published>2026-11-11T00:00:00Z</published>
+    <updated>2026-11-11T00:00:00Z</updated>
+    <summary>Any authenticated user can overwrite the platform-wide metrics configuration. gpustack, CVSS 5.4 Medium, CWE-862 Missing authorization. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
   </entry>
   <entry>
     <title>GHSA-mp49-qvg2-jp9f: Missing authorization on POST /v2/model-instances allows cross-tenant model-instance injection</title>
