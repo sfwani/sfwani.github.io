@@ -592,6 +592,14 @@ h1{
   line-height: 0.95;
   letter-spacing: -0.03em;
 }
+/* A maintainer can publish without a score: say so quietly instead of
+   setting "n/a" at the focal size and colour reserved for real scores. */
+.tablewrap tbody td.c-sc .sc-na{
+  font-size: var(--t-s);
+  font-weight: 400;
+  letter-spacing: 0;
+  color: var(--ink-3);
+}
 .tablewrap .c-sev  { width: 7%;    }
 .tablewrap .c-cls  { width: 13.5%; }
 .tablewrap .c-cwe  { width: 4.4%;  color: var(--ink-2); white-space: nowrap; }

@@ -532,12 +532,16 @@ def advisory_row(n, r, absolute=False):
     chips = "".join(f'<span class="vm"><i>{e(k)}</i><b>{e(val)}</b></span>' for k, val in pairs)
     vector_cell = (f'<td role="cell" class="c-vec">'
                    f'<span class="vm-s">{scale}</span>{chips}</td>')
+    if not r["vector"]:
+        vector_cell = '<td role="cell" class="c-vec"><span class="vm-s">no vector</span></td>'
+    score_cell = (_score_text(r["score"]) if r["score"] is not None else
+                  '<span class="sc-na" title="Published without a CVSS score">n/a</span>')
     return (
         f'<tr role="row" data-sev="{e(sev.lower())}">\n'
         f'              <th role="rowheader" scope="row" class="c-nr">{n:02d}</th>\n'
         f'              <td role="cell" class="c-id"><a href="{href}">{e(ident)}</a></td>\n'
         f'              <td role="cell" class="c-pkg">{_pkg(r["package"])}</td>\n'
-        f'              <td role="cell" class="c-sc">{_score_text(r["score"])}</td>\n'
+        f'              <td role="cell" class="c-sc">{score_cell}</td>\n'
         f'              <td role="cell" class="c-sev sev-{SEV_CLASS[sev]}">{sev}</td>\n'
         f'              <td role="cell" class="c-cls">{e(label(r["cwe"]))}</td>\n'
         f'              <td role="cell" class="c-cwe">{(r["cwe"] or "").replace("CWE-", "")}</td>\n'

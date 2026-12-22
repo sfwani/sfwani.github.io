@@ -6,7 +6,7 @@ seo_title: "Published security advisories credited to Sanaan Fayaz Wani"
 role: "Every advisory below is published and credited. Reports still in coordinated disclosure are not listed, named or hinted at until the maintainer publishes them."
 description: Published security advisories credited to Sanaan Fayaz Wani, with CVSS base vectors, weakness classes and full writeups.
 permalink: /advisories/
-last_modified_at: 2026-12-22T19:56:33+00:00
+last_modified_at: 2026-12-22T20:03:32+00:00
 ---
 
 <section class="sec g" id="advisories" aria-labelledby="h-adv">
@@ -460,11 +460,11 @@ last_modified_at: 2026-12-22T19:56:33+00:00
               <th role="rowheader" scope="row" class="c-nr">36</th>
               <td role="cell" class="c-id"><a href="/advisories/ghsa-phq3-cjxc-56h7/">GHSA-phq3-cjxc-56h7</a></td>
               <td role="cell" class="c-pkg">harbor</td>
-              <td role="cell" class="c-sc">n/a</td>
+              <td role="cell" class="c-sc"><span class="sc-na" title="Published without a CVSS score">n/a</span></td>
               <td role="cell" class="c-sev sev-high">High</td>
               <td role="cell" class="c-cls">Symlink following</td>
               <td role="cell" class="c-cwe">59</td>
-              <td role="cell" class="c-vec"><span class="vm-s">v4.0</span></td>
+              <td role="cell" class="c-vec"><span class="vm-s">no vector</span></td>
               <td role="cell" class="c-pub">2026-12-21</td>
             </tr>
             <tr role="row" class="peek" id="peek-36" data-sev="high" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"></p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to 0.31.0</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>11 days</b><small>Reported privately 2026-12-10, published 2026-12-21</small></div><a class="pk-a" href="/advisories/ghsa-phq3-cjxc-56h7/">Read the writeup &rarr;</a></div></td></tr>
@@ -472,11 +472,11 @@ last_modified_at: 2026-12-22T19:56:33+00:00
               <th role="rowheader" scope="row" class="c-nr">37</th>
               <td role="cell" class="c-id"><a href="/advisories/ghsa-97w7-rfwc-w8vh/">GHSA-97w7-rfwc-w8vh</a></td>
               <td role="cell" class="c-pkg">harbor</td>
-              <td role="cell" class="c-sc">n/a</td>
+              <td role="cell" class="c-sc"><span class="sc-na" title="Published without a CVSS score">n/a</span></td>
               <td role="cell" class="c-sev sev-high">High</td>
               <td role="cell" class="c-cls">Argument injection</td>
               <td role="cell" class="c-cwe">88</td>
-              <td role="cell" class="c-vec"><span class="vm-s">v4.0</span></td>
+              <td role="cell" class="c-vec"><span class="vm-s">no vector</span></td>
               <td role="cell" class="c-pub">2026-12-21</td>
             </tr>
             <tr role="row" class="peek" id="peek-37" data-sev="high" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"></p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to 0.31.0</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>11 days</b><small>Reported privately 2026-12-10, published 2026-12-21</small></div><a class="pk-a" href="/advisories/ghsa-97w7-rfwc-w8vh/">Read the writeup &rarr;</a></div></td></tr>
@@ -484,11 +484,11 @@ last_modified_at: 2026-12-22T19:56:33+00:00
               <th role="rowheader" scope="row" class="c-nr">38</th>
               <td role="cell" class="c-id"><a href="/advisories/ghsa-gqr9-vvw9-268m/">GHSA-gqr9-vvw9-268m</a></td>
               <td role="cell" class="c-pkg">harbor</td>
-              <td role="cell" class="c-sc">n/a</td>
+              <td role="cell" class="c-sc"><span class="sc-na" title="Published without a CVSS score">n/a</span></td>
               <td role="cell" class="c-sev sev-high">High</td>
               <td role="cell" class="c-cls">Argument injection</td>
               <td role="cell" class="c-cwe">88</td>
-              <td role="cell" class="c-vec"><span class="vm-s">v4.0</span></td>
+              <td role="cell" class="c-vec"><span class="vm-s">no vector</span></td>
               <td role="cell" class="c-pub">2026-12-21</td>
             </tr>
             <tr role="row" class="peek" id="peek-38" data-sev="high" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"></p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to 0.31.0</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>11 days</b><small>Reported privately 2026-12-10, published 2026-12-21</small></div><a class="pk-a" href="/advisories/ghsa-gqr9-vvw9-268m/">Read the writeup &rarr;</a></div></td></tr>
@@ -700,11 +700,11 @@ last_modified_at: 2026-12-22T19:56:33+00:00
               <th role="rowheader" scope="row" class="c-nr">56</th>
               <td role="cell" class="c-id"><a href="/advisories/ghsa-7rwq-c36m-x379/">GHSA-7rwq-c36m-x379</a></td>
               <td role="cell" class="c-pkg">harbor</td>
-              <td role="cell" class="c-sc">n/a</td>
+              <td role="cell" class="c-sc"><span class="sc-na" title="Published without a CVSS score">n/a</span></td>
               <td role="cell" class="c-sev sev-med">Medium</td>
               <td role="cell" class="c-cls">Missing authentication</td>
               <td role="cell" class="c-cwe">306</td>
-              <td role="cell" class="c-vec"><span class="vm-s">v4.0</span></td>
+              <td role="cell" class="c-vec"><span class="vm-s">no vector</span></td>
               <td role="cell" class="c-pub">2026-12-21</td>
             </tr>
             <tr role="row" class="peek" id="peek-56" data-sev="medium" hidden><td role="cell" colspan="9"><div class="pk"><div><p class="pk-s"></p></div><div class="pk-f"><span class="k-lab">What to do</span><b>Upgrade to 0.31.0</b></div><div class="pk-f"><span class="k-lab">Report to publication</span><b>11 days</b><small>Reported privately 2026-12-10, published 2026-12-21</small></div><a class="pk-a" href="/advisories/ghsa-7rwq-c36m-x379/">Read the writeup &rarr;</a></div></td></tr>
