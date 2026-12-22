@@ -25,8 +25,8 @@ UA = "sfwani-profile-updater"
 
 # These two come from private research notes rather than the API, so they are
 # maintained by hand. Everything else on the page is derived from public data.
-REPORTS_FILED = 257
-PROJECTS_AUDITED = 82
+REPORTS_FILED = 262
+PROJECTS_AUDITED = 83
 
 SEVERITY_RANK = {"critical": 0, "high": 1, "medium": 2, "low": 3}
 SEVERITY_COLOR = {"critical": "8b1a1a", "high": "cf222e", "medium": "d4a72c", "low": "2da44e"}
@@ -53,6 +53,9 @@ CWE_LABELS = {
     "CWE-653": "Improper isolation",
     "CWE-668": "Resource exposure",
     "CWE-1188": "Insecure default",
+    "CWE-15": "External configuration control",
+    "CWE-59": "Symlink following",
+    "CWE-88": "Argument injection",
     "CWE-73": "External file path control",
     "CWE-400": "Resource exhaustion",
     "CWE-441": "Unintended proxy",
@@ -350,7 +353,7 @@ def render_cards(rows):
         hook = _card_hook(r["url"], r["package"])
         cards.append(
             f'<a class="card" data-sev="{e(sev.lower())}" href="{e(r["url"])}">'
-            f'<div class="card-top"><span class="card-score">{r["score"]:.1f}</span>'
+            f'<div class="card-top"><span class="card-score">{_score_text(r["score"])}</span>'
             f'<span class="card-sev">{e(sev)}</span></div>'
             f'<div class="card-proj">{e(r["package"])}</div>'
             f'<p class="card-hook">{e(hook)}</p>'
@@ -487,6 +490,11 @@ SEV_CLASS = {"Critical": "crit", "High": "high", "Medium": "med", "Low": "low"}
 SITE_ORIGIN = "https://sfwani.github.io"
 
 
+def _score_text(score):
+    """A maintainer can publish with no CVSS score; show that plainly, never a number."""
+    return "n/a" if score is None else f"{score:.1f}"
+
+
 def band(score):
     return "Critical" if score >= 9 else "High" if score >= 7 else "Medium" if score >= 4 else "Low"
 
@@ -529,7 +537,7 @@ def advisory_row(n, r, absolute=False):
         f'              <th role="rowheader" scope="row" class="c-nr">{n:02d}</th>\n'
         f'              <td role="cell" class="c-id"><a href="{href}">{e(ident)}</a></td>\n'
         f'              <td role="cell" class="c-pkg">{_pkg(r["package"])}</td>\n'
-        f'              <td role="cell" class="c-sc">{r["score"]:.1f}</td>\n'
+        f'              <td role="cell" class="c-sc">{_score_text(r["score"])}</td>\n'
         f'              <td role="cell" class="c-sev sev-{SEV_CLASS[sev]}">{sev}</td>\n'
         f'              <td role="cell" class="c-cls">{e(label(r["cwe"]))}</td>\n'
         f'              <td role="cell" class="c-cwe">{(r["cwe"] or "").replace("CWE-", "")}</td>\n'

@@ -47,9 +47,17 @@
   "private_report": true,
   "reported": "2026-11-24"
  },
+ "GHSA-7rwq-c36m-x379": {
+  "private_report": true,
+  "reported": "2026-12-10"
+ },
  "GHSA-8p4j-2mm9-rh78": {
   "private_report": true,
   "reported": "2026-05-28"
+ },
+ "GHSA-97w7-rfwc-w8vh": {
+  "private_report": true,
+  "reported": "2026-12-10"
  },
  "GHSA-9jmg-hx5p-h592": {
   "private_report": true,
@@ -75,6 +83,14 @@
   "private_report": true,
   "reported": "2026-04-07"
  },
+ "GHSA-gp9p-w5q7-vx83": {
+  "private_report": true,
+  "reported": "2026-10-24"
+ },
+ "GHSA-gqr9-vvw9-268m": {
+  "private_report": true,
+  "reported": "2026-12-10"
+ },
  "GHSA-h3ww-q6xx-w7x3": {
   "private_report": true,
   "reported": "2026-04-07"
@@ -86,6 +102,10 @@
  "GHSA-jc26-22qp-cgqj": {
   "private_report": true,
   "reported": "2026-05-22"
+ },
+ "GHSA-jm7x-wgc3-gfv3": {
+  "private_report": true,
+  "reported": "2026-10-22"
  },
  "GHSA-jmgj-cq6g-6hr2": {
   "private_report": true,
@@ -103,6 +123,10 @@
   "private_report": true,
   "reported": "2026-10-20"
  },
+ "GHSA-phq3-cjxc-56h7": {
+  "private_report": true,
+  "reported": "2026-12-10"
+ },
  "GHSA-pqxw-g93w-hj9x": {
   "private_report": true,
   "reported": "2026-05-22"
@@ -114,6 +138,10 @@
  "GHSA-r6v3-xxwj-9h42": {
   "private_report": true,
   "reported": "2026-05-22"
+ },
+ "GHSA-v39p-35qf-mwm4": {
+  "private_report": true,
+  "reported": "2026-10-22"
  },
  "GHSA-v3vj-mch3-x6c2": {
   "private_report": true,
@@ -138,6 +166,10 @@
  "GHSA-x8j9-8fmf-r3p7": {
   "private_report": true,
   "reported": "2026-10-28"
+ },
+ "GHSA-x8p8-gv9p-p4mw": {
+  "private_report": true,
+  "reported": "2026-10-22"
  },
  "GHSA-xf86-hfpm-92xr": {
   "private_report": true,

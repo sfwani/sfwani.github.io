@@ -1,6 +1,6 @@
 # Sanaan Fayaz Wani
 
-> Security Engineer at Amazon working in IAM security and agentic AI, and an independent vulnerability researcher. 14 assigned CVEs and 49 published, credited security advisories against AI agent frameworks and the infrastructure that runs large language models, from 167 advisories filed across 59 open source projects.
+> Security Engineer at Amazon working in IAM security and agentic AI, and an independent vulnerability researcher. 14 assigned CVEs and 59 published, credited security advisories against AI agent frameworks and the infrastructure that runs large language models, from 167 advisories filed across 59 open source projects.
 
 Every advisory below is published and credited to Sanaan Fayaz Wani (GitHub: sfwani). Each page carries the root cause, the vulnerable code, reproduction steps and the fix.
 
@@ -11,6 +11,16 @@ Every advisory below is published and credited to Sanaan Fayaz Wani (GitHub: sfw
 
 ## Published advisories
 
+- [GHSA-97w7-rfwc-w8vh](https://sfwani.github.io/advisories/ghsa-97w7-rfwc-w8vh/): harbor, High, no published score, CWE-88. Published 2026-12-21. Advisory of record: https://github.com/harbor-framework/harbor/security/advisories/GHSA-97w7-rfwc-w8vh
+- [GHSA-phq3-cjxc-56h7](https://sfwani.github.io/advisories/ghsa-phq3-cjxc-56h7/): harbor, High, no published score, CWE-59. Published 2026-12-21. Advisory of record: https://github.com/harbor-framework/harbor/security/advisories/GHSA-phq3-cjxc-56h7
+- [GHSA-gqr9-vvw9-268m](https://sfwani.github.io/advisories/ghsa-gqr9-vvw9-268m/): harbor, High, no published score, CWE-88. Published 2026-12-21. Advisory of record: https://github.com/harbor-framework/harbor/security/advisories/GHSA-gqr9-vvw9-268m
+- [GHSA-7rwq-c36m-x379](https://sfwani.github.io/advisories/ghsa-7rwq-c36m-x379/): harbor, Medium, no published score, CWE-306. Published 2026-12-21. Advisory of record: https://github.com/harbor-framework/harbor/security/advisories/GHSA-7rwq-c36m-x379
+- [GHSA-wvhh-j8v9-82p8](https://sfwani.github.io/advisories/ghsa-wvhh-j8v9-82p8/): skypilot, 8.3 High, CWE-639. Published 2026-12-21. Advisory of record: https://github.com/skypilot-org/skypilot/security/advisories/GHSA-wvhh-j8v9-82p8
+- [GHSA-pc25-mw6j-g6gg](https://sfwani.github.io/advisories/ghsa-pc25-mw6j-g6gg/): skypilot, 8.8 High, CWE-639. Published 2026-12-21. Advisory of record: https://github.com/skypilot-org/skypilot/security/advisories/GHSA-pc25-mw6j-g6gg
+- [GHSA-v39p-35qf-mwm4](https://sfwani.github.io/advisories/ghsa-v39p-35qf-mwm4/): skypilot, 8.8 High, CWE-94. Published 2026-12-21. Advisory of record: https://github.com/skypilot-org/skypilot/security/advisories/GHSA-v39p-35qf-mwm4
+- [GHSA-jm7x-wgc3-gfv3](https://sfwani.github.io/advisories/ghsa-jm7x-wgc3-gfv3/): skypilot, 8.8 High, CWE-862. Published 2026-12-21. Advisory of record: https://github.com/skypilot-org/skypilot/security/advisories/GHSA-jm7x-wgc3-gfv3
+- [GHSA-gp9p-w5q7-vx83](https://sfwani.github.io/advisories/ghsa-gp9p-w5q7-vx83/): skypilot, 6.5 Medium, CWE-200. Published 2026-12-21. Advisory of record: https://github.com/skypilot-org/skypilot/security/advisories/GHSA-gp9p-w5q7-vx83
+- [GHSA-x8p8-gv9p-p4mw](https://sfwani.github.io/advisories/ghsa-x8p8-gv9p-p4mw/): skypilot, 8.8 High, CWE-15. Published 2026-12-21. Advisory of record: https://github.com/skypilot-org/skypilot/security/advisories/GHSA-x8p8-gv9p-p4mw
 - [GHSA-2q47-86pq-2x4w](https://sfwani.github.io/advisories/ghsa-2q47-86pq-2x4w/): agenta, 7.3 High, CWE-79. Published 2026-12-16. Advisory of record: https://github.com/Agenta-AI/agenta/security/advisories/GHSA-2q47-86pq-2x4w
 - [GHSA-75mw-h354-ch76](https://sfwani.github.io/advisories/ghsa-75mw-h354-ch76/): agenta, 8.1 High, CWE-287. Published 2026-12-16. Advisory of record: https://github.com/Agenta-AI/agenta/security/advisories/GHSA-75mw-h354-ch76
 - [GHSA-m9g3-hhhh-g2q6](https://sfwani.github.io/advisories/ghsa-m9g3-hhhh-g2q6/): agenta, 8.8 High, CWE-94. Published 2026-12-16. Advisory of record: https://github.com/Agenta-AI/agenta/security/advisories/GHSA-m9g3-hhhh-g2q6

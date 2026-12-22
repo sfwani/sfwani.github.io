@@ -5,8 +5,88 @@
   <link href="https://sfwani.github.io/feed.xml" rel="self"/>
   <link href="https://sfwani.github.io/advisories/"/>
   <id>https://sfwani.github.io/advisories/</id>
-  <updated>2026-12-16T00:00:00Z</updated>
+  <updated>2026-12-21T00:00:00Z</updated>
   <author><name>Sanaan Fayaz Wani</name><uri>https://github.com/sfwani</uri></author>
+  <entry>
+    <title>GHSA-97w7-rfwc-w8vh: harbor trial handoff passes a session file name to claude as an option</title>
+    <link href="https://sfwani.github.io/advisories/ghsa-97w7-rfwc-w8vh/"/>
+    <id>https://sfwani.github.io/advisories/ghsa-97w7-rfwc-w8vh/</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>harbor trial handoff passes a session file name to claude as an option. harbor, High, CWE-88 Argument injection. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+  </entry>
+  <entry>
+    <title>GHSA-phq3-cjxc-56h7: Singularity: symlinks in the staging directory let a container read and overwrite host files</title>
+    <link href="https://sfwani.github.io/advisories/ghsa-phq3-cjxc-56h7/"/>
+    <id>https://sfwani.github.io/advisories/ghsa-phq3-cjxc-56h7/</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>Singularity: symlinks in the staging directory let a container read and overwrite host files. harbor, High, CWE-59 Symlink following. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+  </entry>
+  <entry>
+    <title>GHSA-gqr9-vvw9-268m: Git option injection through a task&#x27;s git_commit_id</title>
+    <link href="https://sfwani.github.io/advisories/ghsa-gqr9-vvw9-268m/"/>
+    <id>https://sfwani.github.io/advisories/ghsa-gqr9-vvw9-268m/</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>Git option injection through a task&#x27;s git_commit_id. harbor, High, CWE-88 Argument injection. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+  </entry>
+  <entry>
+    <title>GHSA-7rwq-c36m-x379: harbor view on a non-loopback host allows unauthenticated job launch</title>
+    <link href="https://sfwani.github.io/advisories/ghsa-7rwq-c36m-x379/"/>
+    <id>https://sfwani.github.io/advisories/ghsa-7rwq-c36m-x379/</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>harbor view on a non-loopback host allows unauthenticated job launch. harbor, Medium, CWE-306 Missing authentication. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+  </entry>
+  <entry>
+    <title>GHSA-wvhh-j8v9-82p8: Storage operations are not scoped to workspaces, letting a user list, delete, or reuse sky-managed storage in workspaces they cannot access</title>
+    <link href="https://sfwani.github.io/advisories/ghsa-wvhh-j8v9-82p8/"/>
+    <id>https://sfwani.github.io/advisories/ghsa-wvhh-j8v9-82p8/</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>Storage operations are not scoped to workspaces, letting a user list, delete, or reuse sky-managed storage in workspaces they cannot access. skypilot, CVSS 8.3 High, CWE-639 Insecure direct object reference. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+  </entry>
+  <entry>
+    <title>GHSA-pc25-mw6j-g6gg: Missing creator check on SkyServe service and pool operations lets any authenticated user read details of, modify, and tear down other users&#x27; services</title>
+    <link href="https://sfwani.github.io/advisories/ghsa-pc25-mw6j-g6gg/"/>
+    <id>https://sfwani.github.io/advisories/ghsa-pc25-mw6j-g6gg/</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>Missing creator check on SkyServe service and pool operations lets any authenticated user read details of, modify, and tear down other users&#x27; services. skypilot, CVSS 8.8 High, CWE-639 Insecure direct object reference. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+  </entry>
+  <entry>
+    <title>GHSA-v39p-35qf-mwm4: Remote code execution on the managed jobs controller via `_class_source` in Sky Batch format metadata</title>
+    <link href="https://sfwani.github.io/advisories/ghsa-v39p-35qf-mwm4/"/>
+    <id>https://sfwani.github.io/advisories/ghsa-v39p-35qf-mwm4/</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>Remote code execution on the managed jobs controller via `_class_source` in Sky Batch format metadata. skypilot, CVSS 8.8 High, CWE-94 Code injection. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+  </entry>
+  <entry>
+    <title>GHSA-jm7x-wgc3-gfv3: Missing authorization on SSH Node Pool routes lets non-admin users modify, delete, deploy and tear down shared node pools</title>
+    <link href="https://sfwani.github.io/advisories/ghsa-jm7x-wgc3-gfv3/"/>
+    <id>https://sfwani.github.io/advisories/ghsa-jm7x-wgc3-gfv3/</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>Missing authorization on SSH Node Pool routes lets non-admin users modify, delete, deploy and tear down shared node pools. skypilot, CVSS 8.8 High, CWE-862 Missing authorization. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+  </entry>
+  <entry>
+    <title>GHSA-gp9p-w5q7-vx83: Non-admin users, including the read-only viewer role, can read plaintext SSH Node Pool passwords</title>
+    <link href="https://sfwani.github.io/advisories/ghsa-gp9p-w5q7-vx83/"/>
+    <id>https://sfwani.github.io/advisories/ghsa-gp9p-w5q7-vx83/</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>Non-admin users, including the read-only viewer role, can read plaintext SSH Node Pool passwords. skypilot, CVSS 6.5 Medium, CWE-200 Information disclosure. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+  </entry>
+  <entry>
+    <title>GHSA-x8p8-gv9p-p4mw: Remote code execution on the API server via client-supplied request environment variables (KUBECONFIG exec credential plugin)</title>
+    <link href="https://sfwani.github.io/advisories/ghsa-x8p8-gv9p-p4mw/"/>
+    <id>https://sfwani.github.io/advisories/ghsa-x8p8-gv9p-p4mw/</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>Remote code execution on the API server via client-supplied request environment variables (KUBECONFIG exec credential plugin). skypilot, CVSS 8.8 High, CWE-15 External configuration control. Writeup by Sanaan Fayaz Wani, the credited reporter.</summary>
+  </entry>
   <entry>
     <title>GHSA-2q47-86pq-2x4w: Stored XSS through trace attachments with an attacker-chosen MIME type</title>
     <link href="https://sfwani.github.io/advisories/ghsa-2q47-86pq-2x4w/"/>
